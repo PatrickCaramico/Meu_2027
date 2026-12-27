@@ -47,6 +47,12 @@ export function viverNaPagina() {
   const Q = M27.prioridades;
   for (const [nome, lugar, data, meta] of [['Marcar o check-up', 'fazer', '2027-03-11', treino.id], ['Renovar o documento', 'agendar', '2027-03-12'], ['Assistir à aula 9', 'agendar', '2027-03-20', curso.id], ['Organizar as fotos da viagem', 'agendar'], ['Responder a pesquisa do condomínio', 'encurtar', '2027-03-11'], ['Comparar mais modelos de cadeira', 'soltar'], ['Ideia: jantar com os amigos', '']]) Q.criar(e, { nome, lugar, data, meta }, '2027-03-08');
   Q.fechar(e, Q.criar(e, { nome: 'Pagar a conta de luz', lugar: 'fazer' }, '2027-03-08').id, 'feita', '2027-03-09');
+  // Três partidas do Começa Aí!: uma ontem e duas hoje.
+  const C = M27.comeca; const jogar = (nome, dia, hora, minutos, fim) => { const t0 = M27.tempo.meiaNoite(dia) + hora * 36e5; C.iniciar(e, C.tarefas(e, dia).find((t) => t.nome === nome), { micro: 'Abrir e deixar pronto', minutos: 10 }, t0, dia); C.encerrar(e, { microFeito: true, ...fim }, t0 + minutos * 6e4, dia); };
+  Q.criar(e, { nome: 'Trocar a senha do banco', lugar: 'fazer' }, '2027-02-20'); C.anotar(e, 'Regar as plantas', '2027-03-09');
+  jogar('Trocar a senha do banco', '2027-03-09', 20, 12, { desfecho: 'concluiu' }); jogar('Regar as plantas', hoje, 8, 6, { desfecho: 'concluiu' }); jogar('Agendar a transferência do dia 5.', hoje, 12, 10, { desfecho: 'avancou' });
+  conquistas.conferir(e, hoje);
+  e.comeca.opcoes.som = false; // abrir o áudio é lento em máquina de teste; o giro com animação liga
   // Dez dias de registros de tempo, com um experimento combinado na semana de 1 de março.
   const P = M27.tempo; const agora = Date.now();
   for (let k = 0; k < 10; k++) {

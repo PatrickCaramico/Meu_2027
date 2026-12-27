@@ -286,7 +286,7 @@
     return { sessoes: lista.length, destravadas: new Set(boas.map((s) => (s.tipo === 'habito' ? `${chaveDe(s)}@${s.data}` : `${chaveDe(s)}|${s.nome}`))).size, ms: lista.reduce((x, s) => x + s.ms, 0), xp: lista.reduce((x, s) => x + s.xp, 0), vitoria: boas.reduce((m, s) => (!m || valor(s) > valor(m) ? s : m), null) };
   }
   const FEITO = { concluiu: 'concluída', minimo: 'versão mínima feita', avancou: 'andou', parou: 'saiu do lugar' };
-  const fraseDaVitoria = (s) => `${s.nome}: ${s.parada > PARADA ? `estava parada há ${s.parada} dias e ` : ''}${s.tipo === 'habito' && s.desfecho === 'concluiu' ? 'feito completo' : FEITO[s.desfecho]}`;
+  const fraseDaVitoria = (s) => `${semPonto(s.nome)}: ${s.parada > PARADA ? `estava parada há ${s.parada} dias e ` : ''}${s.tipo === 'habito' && s.desfecho === 'concluiu' ? 'feito completo' : FEITO[s.desfecho]}`;
 
   /** Marcos na parede que já existe. */
   conquistas.fontes.push((e) => {
@@ -299,7 +299,7 @@
   });
 
   M27.comeca = {
-    MIN, TEMPOS, PEDE, ENERGIAS, TIMERS, BLOCO, PARADA, XP, NIVEIS, VOLTA, chaveDe, tarefas, motivo, separar, modelos, sugerirMicro, versaoMinima, minimas, menores, sortear, noPonteiro, rotacaoAte, curva,
+    MIN, TEMPOS, PEDE, ENERGIAS, TIMERS, BLOCO, PARADA, XP, NIVEIS, VOLTA, semPonto, chaveDe, tarefas, motivo, separar, modelos, sugerirMicro, versaoMinima, minimas, menores, sortear, noPonteiro, rotacaoAte, curva,
     anotar, tirar, guardar, definirPerfil, total, terminaEm, usado, acabou, iniciar, pausar, continuar, estender, marcarMicro, encolher, descartar, metaDoPasso, encerrar, destravou, conta, xp, nivel, resumo, fraseDaVitoria
   };
 })();
