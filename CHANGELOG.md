@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## 1.3.0 (27/12/2026)
+
+Matriz de prioridades: separar o que importa do que só tem pressa.
+
+- **Anote primeiro, decida depois:** uma linha por coisa, sem pensar em ordem. Um toque diz se ela é para fazer agora, dar uma data, encurtar ou soltar.
+- **Soltar também é decidir:** o que não importa sai da sua cabeça, fica no histórico e pode voltar.
+- **A data puxa sozinha:** o que importa passa para Fazer agora dois dias antes, sem mudar a sua escolha.
+- **Ligada às metas:** traga os próximos passos que você já escreveu e veja de qual meta cada coisa faz parte.
+- **Na tela Hoje:** até três prioridades para agora, com conclusão em um toque e desfazer.
+- **Backup:** os da 1.0.0 e da 1.2.0 continuam entrando. Um backup feito aqui pede a versão 1.3.0 ou mais nova. O número 1.1.0 não foi usado.
+
 ## 1.2.0 (27/12/2026)
 
 Pra onde foi meu tempo? Um registro livre do dia, que não trata descanso como perda.
