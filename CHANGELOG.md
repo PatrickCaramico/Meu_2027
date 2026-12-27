@@ -8,4 +8,6 @@ Primeira versão.
 - **Quatro tipos de meta em sete áreas:** resultado, hábito, projeto e limite, cada uma com porquê, prazo, menor próximo passo e progresso.
 - **Ritmo e projeção:** metas de resultado mostram quanto falta por mês e por semana e onde você chega se continuar como está.
 - **Tela Hoje:** o anel do ano com os dias restantes, até três metas em foco, os hábitos da semana com marcação em um toque e a sequência de cada um.
+- **Modo recuperação:** quando algo fura, uma rota de volta com horário entre 24 e 48 horas, versão mínima e a meta da semana ajustada, sem zerar e sem cobrar em dobro.
+- **Cinco conselhos guiados:** furei, estou sem tempo, perdi a motivação, meta atrasada e quero desistir. Regras fixas, sem inteligência artificial.
 - **Instala no celular e funciona sem internet.** Tema escuro, claro ou o do sistema.

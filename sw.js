@@ -2,7 +2,7 @@
    MARCA muda quando qualquer arquivo muda (npm run marca; o teste confere). É ela que faz o navegador perceber a versão nova,
    que fica esperando até a pessoa tocar em "Atualizar" ou fechar o app. */
 const VERSAO = '1.0.0';
-const MARCA = '69641e5cd8';
+const MARCA = '29b6aeb068';
 const GUARDADO = `meu-2027-${VERSAO}-${MARCA}`;
 const ARQUIVOS = [
   './',
@@ -16,6 +16,8 @@ const ARQUIVOS = [
   'js/ritmo.js',
   'js/habitos.js',
   'js/metas.js',
+  'js/recuperacao.js',
+  'js/conselhos.js',
   'js/abertura.js',
   'js/loja.js',
   'js/ui.js',
@@ -25,6 +27,7 @@ const ARQUIVOS = [
   'js/tela-abertura.js',
   'js/tela-metas.js',
   'js/tela-hoje.js',
+  'js/tela-rota.js',
   'js/inicio.js',
   'fontes/bricolage.woff2',
   'fontes/figtree.woff2',

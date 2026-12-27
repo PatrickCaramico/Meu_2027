@@ -181,6 +181,20 @@ html:has(#aviso.visivel) { scroll-padding-bottom: 220px; } body:has(#aviso.visiv
 .etapas { display: grid; } .etapas button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 50px; padding: 6px 0; border: 0; background: none; text-align: left; } .etapas small { display: block; }
 .caixa { display: grid; place-items: center; width: 26px; height: 26px; flex: none; border: 2px solid var(--linha-forte); border-radius: 8px; } [aria-pressed="true"] .caixa { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
 
+/* ---------- Rota de volta ---------- */
+.recuperar { background: linear-gradient(150deg, var(--ceu-1), var(--ceu-2)); } .recuperar > ul { display: grid; gap: 18px; }
+.regra { color: var(--elo); font: 600 1rem/1.35 var(--titulo); } .regra.grande { font-size: clamp(1.25rem, 1.1rem + 1vw, 1.7rem); }
+.rota { display: grid; gap: 10px; } .rota + .rota { padding-top: 18px; border-top: 1px solid var(--linha); }
+.curva { width: 100%; max-width: 320px; height: 56px; fill: none; stroke-width: 3; stroke-linecap: round; } .curva .antes { stroke: var(--linha-forte); stroke-dasharray: 1 8; } .curva .depois { stroke: var(--ciano); } .furo { fill: var(--ceu-2); stroke: var(--linha-forte); } .volta { fill: var(--roxo); stroke: none; }
+.convite .depois { stroke-dasharray: 2 9; } .convite .volta { fill: var(--ceu-2); stroke: var(--roxo); }
+.quando { color: var(--elo); font-weight: 650; } .rota h3 { font: 650 1.15rem/1.25 var(--titulo); }
+details summary { display: flex; align-items: center; min-height: 44px; color: var(--elo); font-weight: 600; cursor: pointer; } details ol, .plano { display: grid; gap: 10px; padding-left: 1.3em; list-style: decimal; } .plano li::marker, details li::marker { color: var(--elo); font-weight: 700; }
+.conselhos { display: grid; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.conselhos a, .links a, .respostas-lista :is(a, button) { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 9px 14px; border: 1px solid transparent; border-radius: 14px; background: var(--superficie-2); color: var(--texto); text-align: left; text-decoration: none; } .conselhos a:hover, .links a:hover, .respostas-lista :is(a, button):hover { border-color: var(--linha-forte); }
+.conselhos .i, .links .i { color: var(--elo); } .conselhos small, .links small { display: block; } .links span { min-width: 0; }
+.respostas-lista { display: grid; gap: 8px; } .respostas-lista :is(a, button) { min-height: 60px; background: var(--superficie); font-weight: 600; font-size: 1.05rem; } .respostas-lista [aria-pressed="true"] { border-color: var(--elo); }
+#plano, form#revisao[data-tipo="mes"] { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+
 /* ---------- Telas maiores ---------- */
 @media (min-width: 700px) {
   .ano { justify-content: flex-start; text-align: left; } .janela { margin: auto; border-radius: 24px; } .painel { padding: 22px; } .faixa:not(.recuperar) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; } .faixa > p { flex: 1 1 260px; }
