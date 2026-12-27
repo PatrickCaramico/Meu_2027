@@ -46,7 +46,7 @@ test('editar: data, meta e lugar; excluir com desfazer e reabrir o que foi feito
   await expect(page.locator('#tela')).not.toContainText('Vender a câmera antiga');
   await page.locator('#aviso').getByRole('button', { name: 'Desfazer' }).click();
   await expect(lugar(page, 'fazer')).toContainText('Vender a câmera antiga');
-  await page.getByText('Feitas e soltas (1)').click();
+  await page.getByText('Feitas e soltas (2)').click();
   await page.getByRole('button', { name: /Pagar a conta de luz/ }).click();
   await expect(lugar(page, 'fazer')).toContainText('Pagar a conta de luz');
   await page.getByText('Trazer um próximo passo das metas').click();
