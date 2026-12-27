@@ -4,7 +4,7 @@
   'use strict';
   const M27 = (globalThis.M27 = globalThis.M27 || {});
   const VERSAO_APP = '1.3.0';
-  const FORMATO = 4; // sobe quando um campo muda de sentido ou uma fatia nova não puder ser perdida por versões antigas. 1: metas; 2: não usado; 3: tempo; 4: prioridades
+  const FORMATO = 5; // sobe quando um campo muda de sentido ou uma fatia nova não puder ser perdida por versões antigas. 1: metas; 2: não usado; 3: tempo; 4: prioridades; 5: Começa Aí!
   const fatias = new Map();
 
   const novoId = () => globalThis.crypto.randomUUID().replace(/-/g, '').slice(0, 12);

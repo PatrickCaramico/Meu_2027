@@ -16,6 +16,8 @@
     juntar: (a, n) => (a.texto ? a : n)
   });
 
+  /** Outros módulos acrescentam marcos aqui: cada função recebe o estado e devolve [{ id com ':', titulo, detalhe, area }]. */
+  const fontes = [];
   /** Marcos que valem agora: [{ id fixo, titulo, detalhe, area }]. */
   function alcancados(e, hoje) {
     const lista = [];
@@ -33,7 +35,7 @@
       }
     }
     for (const r of e.rotas) if (r.situacao === 'cumprida') { const m = metas.achar(e, r.meta); if (m) lista.push({ id: `volta:${r.id}`, titulo: 'Voltou depois de um furo', detalhe: m.nome, area: m.area }); }
-    return lista;
+    return [...lista, ...fontes.flatMap((f) => f(e))];
   }
   /** Põe na parede o que é novo e devolve a lista. O que foi ganho em outro dia fica, mesmo que o número caia; o de hoje sai se a marca foi desfeita. */
   function conferir(e, hoje) {
@@ -60,5 +62,5 @@
     if (cid.includes(':')) c.oculta = true; else e.conquistas = e.conquistas.filter((x) => x !== c);
     return true;
   }
-  M27.conquistas = { conferir, visiveis, criar, tirar, resumo: (n) => T.plural(n, 'conquista', 'conquistas') };
+  M27.conquistas = { fontes, conferir, visiveis, criar, tirar, resumo: (n) => T.plural(n, 'conquista', 'conquistas') };
 })();
