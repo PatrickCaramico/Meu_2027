@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const M27 = (globalThis.M27 = globalThis.M27 || {});
-  const VERSAO_APP = '1.0.0';
+  const VERSAO_APP = '1.2.0';
   const FORMATO = 3; // sobe quando um campo muda de sentido ou uma fatia nova não puder ser perdida por versões antigas. 1: metas; 2: reservado para as prioridades; 3: tempo
   const fatias = new Map();
 

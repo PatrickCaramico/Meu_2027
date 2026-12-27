@@ -1,8 +1,8 @@
 /* Meu 2027: guarda o app no aparelho para abrir na hora e sem internet.
    MARCA muda quando qualquer arquivo muda (npm run marca; o teste confere). É ela que faz o navegador perceber a versão nova,
    que fica esperando até a pessoa tocar em "Atualizar" ou fechar o app. */
-const VERSAO = '1.0.0';
-const MARCA = 'fef06445a6';
+const VERSAO = '1.2.0';
+const MARCA = '00485c2570';
 const GUARDADO = `meu-2027-${VERSAO}-${MARCA}`;
 const ARQUIVOS = [
   './',

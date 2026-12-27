@@ -39,7 +39,7 @@ async function sessao(vp, tema, fotos) {
 const responder = (n) => async (p) => { for (let k = 0; k < n; k++) await p.locator('.respostas-lista button').first().click(); };
 const cel = { width: 390, height: 844 };
 await sessao({ width: 1280, height: 860 }, 'escuro', [['hoje', 'hoje']]);
-await sessao(cel, 'escuro', [['celular-hoje', 'hoje'], ['celular-pergunta', (i) => `conselho/furei/${i.treino}`, responder(1)], ['celular-plano', (i) => `conselho/furei/${i.treino}`, responder(2)], ['celular-rota', 'rota'], ['celular-meta', (i) => `meta/${i.reserva}`], ['celular-revisao', 'revisao/semana/2027-03-01'], ['celular-conquistas', 'conquistas']]);
+await sessao(cel, 'escuro', [['celular-hoje', 'hoje'], ['celular-pergunta', (i) => `conselho/furei/${i.treino}`, responder(1)], ['celular-plano', (i) => `conselho/furei/${i.treino}`, responder(2)], ['celular-rota', 'rota'], ['celular-meta', (i) => `meta/${i.reserva}`], ['celular-revisao', 'revisao/semana/2027-03-01'], ['celular-conquistas', 'conquistas'], ['celular-tempo', 'tempo'], ['celular-semana', 'tempo/semana/2027-03-01'], ['celular-sugado', 'tempo', (p) => p.getByRole('button', { name: 'Fui sugado' }).click()]]);
 await sessao(cel, 'claro', [['celular-claro', 'hoje', (p) => p.locator('.habitos').evaluate((x) => { document.documentElement.scrollTop = x.offsetTop - 140; })]]);
 await sessao(cel, 'escuro', [['celular-abertura', 'hoje', (p) => p.evaluate(() => { M27.loja.apagarTudo(); })]]);
 await nav.close();
