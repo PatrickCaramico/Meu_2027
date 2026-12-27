@@ -21,6 +21,14 @@ globalThis.M27_VERSOES = [
     "d": "o anel do ano com os dias restantes, até três metas em foco, os hábitos da semana com marcação em um toque e a sequência de cada um."
    },
    {
+    "t": "Modo recuperação:",
+    "d": "quando algo fura, uma rota de volta com horário entre 24 e 48 horas, versão mínima e a meta da semana ajustada, sem zerar e sem cobrar em dobro."
+   },
+   {
+    "t": "Cinco conselhos guiados:",
+    "d": "furei, estou sem tempo, perdi a motivação, meta atrasada e quero desistir. Regras fixas, sem inteligência artificial."
+   },
+   {
     "t": "Instala no celular e funciona sem internet.",
     "d": "Tema escuro, claro ou o do sistema."
    }
