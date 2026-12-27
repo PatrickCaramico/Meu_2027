@@ -10,4 +10,6 @@ Primeira versão.
 - **Tela Hoje:** o anel do ano com os dias restantes, até três metas em foco, os hábitos da semana com marcação em um toque e a sequência de cada um.
 - **Modo recuperação:** quando algo fura, uma rota de volta com horário entre 24 e 48 horas, versão mínima e a meta da semana ajustada, sem zerar e sem cobrar em dobro.
 - **Cinco conselhos guiados:** furei, estou sem tempo, perdi a motivação, meta atrasada e quero desistir. Regras fixas, sem inteligência artificial.
+- **Revisões:** a da semana em três passos e a do mês por área, com histórico.
+- **Parede de conquistas** com marcos automáticos e os seus, e uma **carta** para dezembro de 2027.
 - **Instala no celular e funciona sem internet.** Tema escuro, claro ou o do sistema.
