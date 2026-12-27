@@ -7,7 +7,7 @@
   const QUEBRADO = 'meu-2027:recuperar'; // se o que está salvo não puder ser lido, fica guardado aqui em vez de ser apagado
   const VOLTAS = 10;
   const loja = { estado: null, pilha: [], aoMudar: () => {}, aoFalhar: () => {} };
-  const op = () => ({ hoje: D.hoje(), agora: D.agora() });
+  const op = () => ({ hoje: D.hoje(), agora: D.agora(), instante: Date.now() });
 
   function carregar() {
     let bruto = null;
