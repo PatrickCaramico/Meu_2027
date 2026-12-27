@@ -1,5 +1,18 @@
 # Histórico de versões
 
+## 1.2.0 (27/12/2026)
+
+Pra onde foi meu tempo? Um registro livre do dia, que não trata descanso como perda.
+
+- **Troca em um toque:** dê play no que está fazendo e toque na próxima atividade quando mudar. O cronômetro fica na tela Hoje e continua certo depois de fechar o app ou ficar sem internet.
+- **Fui sugado:** percebeu só no fim? Registre depois, com categoria e duração aproximada. O que estava rodando abre espaço sozinho.
+- **Onze categorias, do seu jeito:** você decide o que é intencional, neutro ou vazamento, na categoria ou em um registro só. Descanso merecido nunca é vazamento.
+- **Registros que se corrigem:** editar, dividir, excluir e ajustar um play esquecido, com desfazer. O que cruza a meia-noite conta dividido entre os dias.
+- **Relatório sem bronca:** dia e semana por categoria, tempo intencional, vazamento e os horários em que ele mais acontece, também em tabela.
+- **O que caberia ali:** o vazamento da semana comparado com os seus hábitos e projetos, com a duração que você informar.
+- **Experimento da semana:** um passo opcional na revisão propõe 15 minutos a menos no maior vazamento e depois mostra se funcionou.
+- **Backup:** os da 1.0.0 continuam entrando. Um backup feito aqui não abre em versões antigas, que avisam para atualizar.
+
 ## 1.0.0 (27/12/2026)
 
 Primeira versão.

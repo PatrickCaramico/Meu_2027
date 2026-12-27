@@ -1,6 +1,44 @@
 /* Gerado do CHANGELOG.md por npm run marca. Não edite à mão. */
 globalThis.M27_VERSOES = [
  {
+  "versao": "1.2.0",
+  "data": "27/12/2026",
+  "mudancas": [
+   {
+    "t": "Troca em um toque:",
+    "d": "dê play no que está fazendo e toque na próxima atividade quando mudar. O cronômetro fica na tela Hoje e continua certo depois de fechar o app ou ficar sem internet."
+   },
+   {
+    "t": "Fui sugado:",
+    "d": "percebeu só no fim? Registre depois, com categoria e duração aproximada. O que estava rodando abre espaço sozinho."
+   },
+   {
+    "t": "Onze categorias, do seu jeito:",
+    "d": "você decide o que é intencional, neutro ou vazamento, na categoria ou em um registro só. Descanso merecido nunca é vazamento."
+   },
+   {
+    "t": "Registros que se corrigem:",
+    "d": "editar, dividir, excluir e ajustar um play esquecido, com desfazer. O que cruza a meia-noite conta dividido entre os dias."
+   },
+   {
+    "t": "Relatório sem bronca:",
+    "d": "dia e semana por categoria, tempo intencional, vazamento e os horários em que ele mais acontece, também em tabela."
+   },
+   {
+    "t": "O que caberia ali:",
+    "d": "o vazamento da semana comparado com os seus hábitos e projetos, com a duração que você informar."
+   },
+   {
+    "t": "Experimento da semana:",
+    "d": "um passo opcional na revisão propõe 15 minutos a menos no maior vazamento e depois mostra se funcionou."
+   },
+   {
+    "t": "Backup:",
+    "d": "os da 1.0.0 continuam entrando. Um backup feito aqui não abre em versões antigas, que avisam para atualizar."
+   }
+  ]
+ },
+ {
   "versao": "1.0.0",
   "data": "27/12/2026",
   "mudancas": [

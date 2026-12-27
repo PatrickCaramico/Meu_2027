@@ -31,6 +31,20 @@ São regras fixas, escritas em [`js/conselhos.js`](js/conselhos.js). Não há in
 
 **Como a sequência conta:** ela soma semanas cumpridas. Uma semana incompleta ou em branco só pausa a contagem. Depois de duas semanas em branco seguidas ela recomeça, e a sua melhor sequência e o total continuam guardados.
 
+## Pra onde foi meu tempo?
+
+Um registro livre do dia inteiro, para olhar sem culpa. Dê play no que está fazendo e, quando mudar, toque na próxima atividade: a anterior fecha no mesmo instante.
+
+<img src="docs/celular-tempo.webp" alt="Cronômetro rodando e as categorias para trocar em um toque" width="265"> <img src="docs/celular-semana.webp" alt="Relatório da semana: tempo intencional, neutro e vazamento, dia a dia" width="265"> <img src="docs/celular-sugado.webp" alt="Fui sugado: categoria e duração aproximada" width="265">
+
+- **Fui sugado:** para quando você só percebe no fim. Escolha a categoria e 15, 30, 60 minutos ou outro valor.
+- **Você decide o que é vazamento.** Cada categoria é intencional, neutra ou vazamento, e um registro pode contar diferente da categoria dele. Descanso merecido nunca é vazamento.
+- **Esqueceu o play ligado?** Ajuste o começo ou diga quando parou. Registros passados podem ser editados, divididos e excluídos, com desfazer.
+- **O que caberia ali:** o vazamento da semana em vezes dos seus hábitos e sessões dos seus projetos. O app pergunta quanto dura cada um, não inventa meta e não soma nada à próxima semana.
+- **Experimento da semana:** no fim da revisão semanal, um passo opcional propõe 15 minutos a menos no maior vazamento. Depois ele mostra se funcionou, ou diz que há poucos dias registrados para saber.
+
+Não é um Pomodoro. Se você usa outro app de foco, como o FocoWave, registre a sessão pronta em *Tempo*, *Registrar algo que já fiz*.
+
 ## O que mais ele faz
 
 <img src="docs/celular-meta.webp" alt="Meta de resultado com o ritmo necessário e a projeção" width="265"> <img src="docs/celular-revisao.webp" alt="Revisão da semana, primeiro passo" width="265"> <img src="docs/celular-conquistas.webp" alt="Parede de conquistas" width="265">
@@ -74,6 +88,7 @@ Não há build: edite e recarregue. Para usar sem publicar, baixe o repositório
 | `js/modelo.js` | Formato dos dados: cada módulo registra a sua fatia |
 | `js/metas.js`, `js/ritmo.js`, `js/habitos.js` | Metas, ritmo necessário e projeção, semanas e sequência |
 | `js/recuperacao.js`, `js/conselhos.js` | Rota de volta e os cinco conselhos |
+| `js/tempo.js` | Registros de tempo, divisão por dia, totais, comparação com as metas e experimento |
 | `js/revisoes.js`, `js/conquistas.js`, `js/abertura.js`, `js/backup.js` | Revisões, parede e carta, as três perguntas, exportar e importar |
 | `js/loja.js`, `js/app.js`, `js/ui.js`, `js/tela-*.js` | Gravação e desfazer, navegação, peças e telas |
 
@@ -81,7 +96,7 @@ Não há build: edite e recarregue. Para usar sem publicar, baixe o repositório
 
 ```bash
 npm install           # uma vez, só para os testes
-npm test              # lógica: ritmo, sequência, modo recuperação, revisões, backup, contraste
+npm test              # lógica: ritmo, sequência, modo recuperação, tempo, revisões, backup, contraste
 npm run navegador     # fluxos reais, acessibilidade (axe), sem internet e atualização
 npm run servir        # http://localhost:8080
 npm run marca         # depois de mudar qualquer arquivo do app ou o CHANGELOG
@@ -91,21 +106,22 @@ Na primeira vez, `npx playwright install chromium` baixa o navegador dos testes.
 
 ### Acrescentar um módulo
 
-Um módulo novo é um arquivo em `js/`, com uma linha no `index.html`, e entra por três portas, sem mexer nos outros:
+Um módulo novo é um arquivo em `js/`, com uma linha no `index.html`, e entra por quatro portas, sem mexer nos outros:
 
 ```js
 M27.modelo.fatia('prioridades', { inicial: () => [], limpar: (bruto) => [], juntar: (aqui, backup) => aqui }); // salvo, exportado e importado
 M27.app.registrar('prioridades', { titulo: 'Prioridades', menu: { nome: 'Prioridades', icone: 'alvo', ordem: 35 }, desenhar: (estado, op) => '<h1 tabindex="-1">…</h1>' });
 M27.app.cartao({ ordem: 35, lado: 'principal', desenhar: (estado, op) => '' }); // um bloco na tela Hoje
+M27.app.passo({ titulo: 'Prioridades', convite: 'Rever prioridades (opcional)', existe: (estado, segunda, op) => true, desenhar: (estado, segunda, op) => '', resumo: (estado, segunda, op) => '' }); // um passo opcional no fim da revisão da semana
 ```
 
-Com mais de cinco telas, o menu do celular passa a mostrar "Mais". Ao criar uma fatia, suba `FORMATO` em `js/modelo.js`, para uma versão antiga não importar um backup que ela não entende.
+Com mais de cinco telas, o menu do celular passa a mostrar "Mais". Ao criar uma fatia, suba `FORMATO` em `js/modelo.js`, para uma versão antiga não importar um backup que ela não entende. O formato 2 está reservado para as prioridades. Uma fatia que a versão atual não conhece atravessa a importação e a exportação inteira.
 
 Para lançar uma versão, suba o número em `package.json` e `js/modelo.js`, escreva no `CHANGELOG.md`, rode `npm run marca` e crie a tag `vX.Y.Z`.
 
 ## Próximos passos
 
-- **1.1 e 1.2:** matriz de prioridades, detector de tempo e assinaturas.
+- Matriz de prioridades e assinaturas.
 
 ## Licença
 
