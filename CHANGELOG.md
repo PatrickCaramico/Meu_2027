@@ -1,5 +1,19 @@
 # Histórico de versões
 
+## 1.4.0 (27/12/2026)
+
+Começa Aí! Uma roleta para destravar o primeiro passo, com um timer curto e permissão de parar.
+
+- **Sem cadastrar de novo:** a roleta gira com as prioridades de Fazer agora, os próximos passos das metas e os hábitos de hoje. Também aceita uma tarefa avulsa, que vira prioridade com um toque.
+- **Só o que cabe agora:** diga quanto tempo e energia você tem. Se nada couber, o app oferece uma versão mínima.
+- **A palavra final é sua:** gire de novo quantas vezes quiser, escolha direto na lista ou faça um melhor de 3. Animação e som se desligam.
+- **Micro-passo de 2 minutos:** parte do próximo passo que você já escreveu, ou de um modelo, e dá para editar antes de começar.
+- **Parar sem culpa:** timer de 5, 10 ou 25 minutos, com pausa e blocos a mais. A conta continua certa depois de fechar o app.
+- **Tá difícil?** Diminua a tarefa ou troque por outra menor. O que você já fez conta como avanço.
+- **O resultado volta para a origem:** concluir fecha a prioridade, marca o hábito ou atualiza a meta. O tempo só entra em Pra onde foi meu tempo? se você escolher uma categoria.
+- **XP que só soma:** dez níveis, conquistas novas na parede e um resumo do dia e da semana, também na revisão. Não há sequência diária, e dia parado não tira nada.
+- **Backup:** os da 1.0.0, 1.2.0 e 1.3.0 continuam entrando. Um backup feito aqui pede a versão 1.4.0 ou mais nova.
+
 ## 1.3.0 (27/12/2026)
 
 Matriz de prioridades: separar o que importa do que só tem pressa.
