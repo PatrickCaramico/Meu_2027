@@ -44,6 +44,16 @@ export function viverNaPagina() {
   Object.assign(R.abrir(e, 'semana', '2027-02-22'), { avancei: 'Terminei a primeira metade do curso.', foco: 'Dormir mais cedo.', feitaEm: '2027-02-28' });
   const mes = R.abrir(e, 'mes', '2027-02'); mes.feitaEm = '2027-03-01'; mes.areas.corpo = { nota: 4, texto: 'Voltei depois da semana parada.' }; mes.areas.dinheiro = { nota: 3, texto: '' };
   e.carta = { texto: 'Oi. Se você está lendo isto em dezembro, chegamos.\n\nEspero que a reserva exista e que o curso tenha acabado. Mais do que isso, espero que você tenha voltado todas as vezes em que parou.', em: '2027-01-06' };
+  // Dez dias de registros de tempo, com um experimento combinado na semana de 1 de março.
+  const P = M27.tempo; const agora = Date.now();
+  for (let k = 0; k < 10; k++) {
+    const zero = P.meiaNoite(D.somar('2027-03-01', k)); const util = k % 7 < 5;
+    const blocos = util ? [['foco', 9, 3], ['espera', 12, 0.5], ['foco', 13.5, 2.5 + (k % 3) / 2], ['tarefa', 17, 0.75], ['casa', 18, 1], ['rolagem', k % 2 ? 21 : 21.5, k < 7 ? 1.25 : 0.5]] : [['casa', 10, 2.5], ['canal', 14, 2], ['descanso', 16.5, 2], ['rolagem', 22, 2.5], ['jogo', 20, 1.5]];
+    for (const [cat, h, horas] of blocos) P.registrar(e, { cat, de: zero + h * P.HORA, ate: zero + (h + horas) * P.HORA }, agora);
+  }
+  P.definirDuracao(e, treino.id, 60); P.definirDuracao(e, curso.id, 45);
+  P.combinar(e, '2027-03-01', P.meiaNoite('2027-03-08') - 1);
+  P.comecar(e, 'casa', agora - 47 * P.MIN);
   loja.estado = M27.modelo.limparEstado(e, hoje);
   loja.ajustar(() => {});
   return { treino: treino.id, leitura: leitura.id, reserva: reserva.id, curso: curso.id, tela: tela.id };
