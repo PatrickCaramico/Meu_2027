@@ -9,7 +9,7 @@ async function conferir(page, onde) {
   expect.soft(v, onde).toEqual([]); // segue para as outras telas e mostra tudo de uma vez
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${onde} não rola para o lado`).toBeLessThanOrEqual(0);
 }
-const telas = (ids) => ['hoje', 'metas', `meta/${ids.reserva}`, `meta/${ids.curso}`, `meta/${ids.treino}`, `meta/${ids.tela}`, 'rota', 'conselho/furei', `conselho/furei/${ids.treino}`, 'revisoes', 'revisao/semana/2027-03-01', 'revisao/mes/2027-02', 'ver-revisao/mes/2027-02', 'conquistas', 'carta', 'ajustes'];
+const telas = (ids) => ['hoje', 'metas', `meta/${ids.reserva}`, `meta/${ids.curso}`, `meta/${ids.treino}`, `meta/${ids.tela}`, 'rota', 'conselho/furei', `conselho/furei/${ids.treino}`, 'revisoes', 'revisao/semana/2027-03-01', 'revisao/mes/2027-02', 'ver-revisao/mes/2027-02', 'conquistas', 'carta', 'ajustes', 'tempo', 'tempo/dia/2027-03-07', 'tempo/semana/2027-03-01', 'tempo/categorias'];
 for (const tema of ['escuro', 'claro']) {
   test(`axe na abertura e no app vazio, tema ${tema}`, async ({ page }) => {
     await page.goto('./');
@@ -18,7 +18,7 @@ for (const tema of ['escuro', 'claro']) {
     await page.getByRole('button', { name: 'Pular a abertura' }).click();
     await conferir(page, 'fim da abertura');
     await page.getByRole('button', { name: 'Começar do zero' }).click();
-    for (const t of ['hoje', 'metas', 'rota', 'conselho/furei', 'revisoes', 'conquistas']) { await ir(page, t); await conferir(page, `${t} vazia`); }
+    for (const t of ['hoje', 'metas', 'rota', 'conselho/furei', 'revisoes', 'conquistas', 'tempo', 'tempo/semana', 'tempo/dia/2027-03-09']) { await ir(page, t); await conferir(page, `${t} vazia`); }
   });
   for (const parte of [0, 1, 2]) test(`axe em todas as telas, parte ${parte + 1}, tema ${tema}`, async ({ page }) => {
     const ids = await comHistoria(page);
@@ -34,12 +34,20 @@ for (const tema of ['escuro', 'claro']) {
     await page.getByRole('button', { name: 'Combinar' }).click();
     await conferir(page, 'aviso');
     await page.getByRole('button', { name: 'Fechar aviso' }).click();
-    for (const [nome, tela, alvo] of [['remarcar', 'rota', '[data-acao="rota-remarcar"]'], ['nova meta', 'metas', '[data-acao="nova-meta"]'], ['excluir', `meta/${ids.reserva}`, '[data-acao="excluir"]'], ['valor', `meta/${ids.reserva}`, '[data-acao="valor"]'], ['versões', 'hoje', '#versao'], ['conquista', 'conquistas', '[data-acao="conquista-nova"]']]) {
+    for (const [nome, tela, alvo] of [['remarcar', 'rota', '[data-acao="rota-remarcar"]'], ['nova meta', 'metas', '[data-acao="nova-meta"]'], ['excluir', `meta/${ids.reserva}`, '[data-acao="excluir"]'], ['valor', `meta/${ids.reserva}`, '[data-acao="valor"]'], ['versões', 'hoje', '#versao'], ['conquista', 'conquistas', '[data-acao="conquista-nova"]'], ['fui sugado', 'tempo', '[data-acao="tempo-depois"]'], ['registro', 'tempo', '[data-acao="tempo-editar"]'], ['ajuste', 'tempo', '[data-acao="tempo-ajustar"]'], ['categoria', 'tempo/categorias', '[data-acao="tempo-categoria"]'], ['duração', 'tempo/semana/2027-03-01', '[data-acao="tempo-duracao"]']]) {
       await ir(page, tela); await page.locator(alvo).first().click(); await conferir(page, nome); await page.keyboard.press('Escape');
       await expect(page.locator(alvo).first(), `${nome}: o foco volta para o botão`).toBeFocused();
     }
   });
 }
+for (const tema of ['escuro', 'claro']) test(`axe no fechamento do tempo e nas tabelas, tema ${tema}`, async ({ page }) => {
+  await comHistoria(page);
+  await page.evaluate((t) => M27.loja.ajustar((e) => { e.config.tema = t; M27.revisoes.abrir(e, 'semana', '2027-03-01').passo = 3; }), tema);
+  await ir(page, 'revisao/semana/2027-03-01'); await conferir(page, 'fechamento do tempo');
+  await ir(page, 'tempo/semana/2027-03-01');
+  for (const s of await page.locator('summary').all()) await s.click();
+  await conferir(page, 'tabelas abertas');
+});
 test('alvos de toque com pelo menos 44 px e nada cortado em 320 px', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   const ids = await comHistoria(page);

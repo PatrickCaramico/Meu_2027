@@ -14,7 +14,7 @@
       const semanal = x.tipo === 'semana';
       if (semanal ? !(D.valida(x.chave) && D.segunda(x.chave) === x.chave) : !(x.tipo === 'mes' && mesValido(x.chave))) return null;
       const r = { id: `${x.tipo}:${x.chave}`, tipo: x.tipo, chave: x.chave, feitaEm: data(x.feitaEm) };
-      if (semanal) return { ...r, passo: Math.round(num(x.passo, 0, 0, 2)), avancei: texto(x.avancei, 2000), furou: texto(x.furou, 2000), foco: texto(x.foco, 2000), motivos: Object.fromEntries(Object.entries(objeto(x.motivos)).filter(([k, v]) => /^[\w:.-]{1,80}$/.test(k) && MOTIVOS[v]).slice(0, 300)) };
+      if (semanal) return { ...r, passo: Math.round(num(x.passo, 0, 0, 9)), avancei: texto(x.avancei, 2000), furou: texto(x.furou, 2000), foco: texto(x.foco, 2000), motivos: Object.fromEntries(Object.entries(objeto(x.motivos)).filter(([k, v]) => /^[\w:.-]{1,80}$/.test(k) && MOTIVOS[v]).slice(0, 300)) };
       const areas = objeto(x.areas);
       return { ...r, areas: Object.fromEntries(Object.keys(M27.areas).map((a) => [a, { nota: Math.round(num(objeto(areas[a]).nota, 0, 0, 5)), texto: texto(objeto(areas[a]).texto, 1000) }])) };
     }, 1000),

@@ -1,17 +1,19 @@
 /* Meu 2027: abre o app, troca de tela e encaminha os toques. Cada botão diz a ação em data-acao; cada módulo registra o que traz.
-   Um módulo novo usa três portas: M27.modelo.fatia (dados), app.registrar (tela, menu e ações) e app.cartao (um bloco na tela Hoje). */
+   Um módulo novo usa quatro portas: M27.modelo.fatia (dados), app.registrar (tela, menu e ações), app.cartao (um bloco na tela Hoje) e app.passo (um passo opcional na revisão da semana). */
 (function () {
   'use strict';
   const M27 = (globalThis.M27 = globalThis.M27 || {});
   const { $, $$, ico, avisar } = M27.ui;
   const loja = M27.loja;
   const NA_BARRA = 5; // no celular, o que passar disso vai para "Mais"
-  const app = (M27.app = { telas: {}, acoes: {}, cartoes: [], depois: [], tela: 'hoje', param: [] });
+  const app = (M27.app = { telas: {}, acoes: {}, cartoes: [], passos: [], depois: [], tela: 'hoje', param: [] });
 
   /** tela: { titulo, desenhar(estado, op, param) → HTML, ligar?(el, estado), menu?: { nome, icone, ordem }, sob?: id da tela que fica acesa no menu } */
   app.registrar = (nome, tela, acoes = {}) => { if (tela) app.telas[nome] = tela; Object.assign(app.acoes, acoes); };
   /** Bloco da tela Hoje: { ordem, lado: 'topo' | 'principal' | 'lateral', desenhar(estado, op) → HTML ou '' }. */
   app.cartao = (c) => { app.cartoes.push(c); app.cartoes.sort((a, b) => a.ordem - b.ordem); };
+  /** Passo opcional no fim da revisão da semana: { titulo, convite, existe(estado, segunda, op), desenhar(…) → HTML, resumo(…) → HTML para o histórico }. */
+  app.passo = (p) => { app.passos.push(p); };
   const itens = () => Object.entries(app.telas).filter(([, t]) => t.menu).map(([id, t]) => ({ id, ...t.menu })).sort((a, b) => a.ordem - b.ordem);
 
   /* ---------- Desenho ---------- */
