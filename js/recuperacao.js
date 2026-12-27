@@ -7,7 +7,7 @@
   const { vetor, texto, num, um, data, id, comId } = modelo.limpos;
   const REGRA = 'Nunca perder duas vezes seguidas.';
   /** Hora sugerida e a última hora em que ainda vale chamar de manhã, tarde ou noite. */
-  const PERIODOS = [['manha', 'manhã', 480, 630], ['tarde', 'tarde', 840, 990], ['noite', 'noite', 1140, 1260]];
+  const PERIODOS = [['manha', 'de manhã', 480, 630], ['tarde', 'à tarde', 840, 990], ['noite', 'à noite', 1140, 1260]];
 
   modelo.fatia('rotas', {
     inicial: () => [],
@@ -27,7 +27,7 @@
       const hora = Math.max(comum, cedo);
       if (hora > ultima || dia * 1440 + hora > agora + 2880) continue;
       const quando = D.somar(hoje, dia);
-      lista.push({ valor: `${quando}@${hora}`, data: quando, hora, periodo, rotulo: `${dia === 1 ? 'Amanhã' : D.DIAS[D.diaSemana(quando)].replace(/^./, (c) => c.toUpperCase())} de ${nome}, ${D.hora(hora)}` });
+      lista.push({ valor: `${quando}@${hora}`, data: quando, hora, periodo, rotulo: `${dia === 1 ? 'Amanhã' : D.DIAS[D.diaSemana(quando)].replace(/^./, (c) => c.toUpperCase())} ${nome}, ${D.hora(hora)}` });
     }
     return lista;
   }
