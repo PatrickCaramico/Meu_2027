@@ -1,0 +1,7 @@
+node_modules/
+test-results/
+site/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
