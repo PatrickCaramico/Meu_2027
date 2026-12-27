@@ -201,6 +201,29 @@ details summary { display: flex; align-items: center; min-height: 44px; color: v
 .focos { display: flex; flex-wrap: wrap; gap: 8px; } .focos legend { float: left; width: 100%; } .focos .selo { width: 28px; height: 28px; border-radius: 9px; font-size: .8rem; }
 .area-mes h2 { display: flex; align-items: center; gap: 10px; }
 
+/* ---------- Tempo: cheio é intencional ou vazamento; o neutro é só contorno, para não depender da cor ---------- */
+.rodando { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; padding: 14px 16px; border-radius: 16px; background: var(--cor-b); color: var(--tinta); }
+.rodando b { display: block; font: 650 1.15rem/1.25 var(--titulo); } .rodando small { color: inherit; } .relogio { font: 750 2.3rem/1 var(--titulo); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.convite-tempo { font: 650 1.35rem/1.2 var(--titulo); }
+.atalhos { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr)); }
+.atalho { display: flex; align-items: center; gap: 10px; min-height: 52px; min-width: 0; padding: 6px 10px 6px 7px; border: 1px solid transparent; border-radius: 14px; background: var(--superficie-2); color: var(--texto); font-weight: 600; line-height: 1.2; text-align: left; }
+.atalho:hover { border-color: var(--linha-forte); } .atalho span { min-width: 0; } .atalho i { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--cor-b); color: var(--tinta); }
+.atalho[aria-pressed="true"] { background: var(--cor-b); color: var(--tinta); border-color: var(--tinta); }
+.chips a { display: inline-flex; align-items: center; flex: none; min-height: 44px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 22px; color: var(--suave); font-weight: 550; text-decoration: none; } .chips [aria-current] { border-color: var(--linha-forte); background: var(--superficie-2); color: var(--texto); }
+.folhear { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .folhear h2 { text-align: center; }
+.registros-t button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 0; border: 0; border-top: 1px solid var(--linha); background: none; text-align: left; } .registros-t li:first-child button { border-top: 0; } .registros-t button > span:not(.so-leitor) { flex: 1; min-width: 0; } .registros-t small { display: block; } .registros-t b { font-weight: 600; } .registros-t .i { color: var(--suave); }
+[data-tipo="intencional"] { background: var(--ciano); } [data-tipo="vazamento"] { background: var(--ambar); } [data-tipo="neutra"] { background: var(--superficie-2); border: 1.5px solid var(--linha-forte); }
+.partes { display: flex; gap: 2px; height: 22px; } .partes i { flex: 0 1 0; min-width: 5px; border-radius: 4px; }
+.partes.fina { height: 12px; min-width: 6px; }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--suave); } .legenda i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 4px; vertical-align: -1px; } .legenda b { color: var(--texto); }
+.barras-t { display: grid; gap: 12px; } .barras-t li { display: grid; gap: 5px; } .barras-t p { display: flex; justify-content: space-between; gap: 12px; } .barras-t span { min-width: 0; } .barras-t b { flex: none; }
+.colunas-t { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; } .colunas-t.horas { grid-template-columns: repeat(24, 1fr); gap: 2px; }
+.colunas-t span { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; height: 120px; border-bottom: 1px solid var(--linha-forte); } .colunas-t.horas span { height: 84px; } .colunas-t span i { width: 100%; max-width: 24px; min-height: 3px; border-radius: 4px 4px 0 0; } .colunas-t small { display: block; height: 1.5em; text-align: center; white-space: nowrap; } .horas small { width: 0; text-align: left; }
+.rola { overflow-x: auto; } table { width: 100%; border-collapse: collapse; font-size: .94rem; font-variant-numeric: tabular-nums; } th, td { padding: 9px 10px 9px 0; border-top: 1px solid var(--linha); text-align: left; font-weight: 400; } thead th { border-top: 0; color: var(--suave); }
+.cabe li { align-items: center; } .cabe span { flex: 1; min-width: 0; } .experimento .b { justify-self: start; }
+.grade.larga { grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); } .janela footer { flex-wrap: wrap; }
+.cores span::before { content: ""; width: 14px; height: 14px; margin-right: 8px; border-radius: 5px; background: var(--cor); border: 1px solid var(--superficie); }
+
 /* ---------- Conquistas e carta ---------- */
 .carta-porta > p { display: flex; align-items: center; gap: 12px; } .carta-porta > p > .i { font-size: 1.4rem; color: var(--elo); } .carta-porta small { display: block; } .carta-porta .b { justify-self: start; }
 .parede { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
@@ -225,4 +248,4 @@ details summary { display: flex; align-items: center; min-height: 44px; color: v
   .volta { animation: pulsar 2.5s ease-in-out infinite; transform-origin: 200px 14px; } @keyframes pulsar { 50% { transform: scale(1.25); } }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-@media (forced-colors: active) { .barra i, .passos .feito, .passos .aqui { background: Highlight; } .barra { border: 1px solid; } }
+@media (forced-colors: active) { .barra i, .passos .feito, .passos .aqui { background: Highlight; } .barra { border: 1px solid; } [data-tipo] { forced-color-adjust: none; } }
