@@ -1,6 +1,48 @@
 /* Gerado do CHANGELOG.md por npm run marca. Não edite à mão. */
 globalThis.M27_VERSOES = [
  {
+  "versao": "1.4.0",
+  "data": "27/12/2026",
+  "mudancas": [
+   {
+    "t": "Sem cadastrar de novo:",
+    "d": "a roleta gira com as prioridades de Fazer agora, os próximos passos das metas e os hábitos de hoje. Também aceita uma tarefa avulsa, que vira prioridade com um toque."
+   },
+   {
+    "t": "Só o que cabe agora:",
+    "d": "diga quanto tempo e energia você tem. Se nada couber, o app oferece uma versão mínima."
+   },
+   {
+    "t": "A palavra final é sua:",
+    "d": "gire de novo quantas vezes quiser, escolha direto na lista ou faça um melhor de 3. Animação e som se desligam."
+   },
+   {
+    "t": "Micro-passo de 2 minutos:",
+    "d": "parte do próximo passo que você já escreveu, ou de um modelo, e dá para editar antes de começar."
+   },
+   {
+    "t": "Parar sem culpa:",
+    "d": "timer de 5, 10 ou 25 minutos, com pausa e blocos a mais. A conta continua certa depois de fechar o app."
+   },
+   {
+    "t": "Tá difícil?",
+    "d": "Diminua a tarefa ou troque por outra menor. O que você já fez conta como avanço."
+   },
+   {
+    "t": "O resultado volta para a origem:",
+    "d": "concluir fecha a prioridade, marca o hábito ou atualiza a meta. O tempo só entra em Pra onde foi meu tempo? se você escolher uma categoria."
+   },
+   {
+    "t": "XP que só soma:",
+    "d": "dez níveis, conquistas novas na parede e um resumo do dia e da semana, também na revisão. Não há sequência diária, e dia parado não tira nada."
+   },
+   {
+    "t": "Backup:",
+    "d": "os da 1.0.0, 1.2.0 e 1.3.0 continuam entrando. Um backup feito aqui pede a versão 1.4.0 ou mais nova."
+   }
+  ]
+ },
+ {
   "versao": "1.3.0",
   "data": "27/12/2026",
   "mudancas": [
