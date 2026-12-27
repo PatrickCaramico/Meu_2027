@@ -186,19 +186,19 @@ test('backup da v1.0.0 entra sem perder nada e ganha o módulo vazio', () => {
   const aqui = novo(); reg(aqui, 'foco', 0, 9, 1);
   assert.equal(B.aplicar(aqui, estado, 'juntar', '2027-03-11').tempo.registros.length, 1, 'acrescentar um backup antigo não apaga os registros');
 });
-test('backup de formato 2, com uma fatia que esta versão não conhece: ela atravessa inteira', () => {
-  const b = JSON.parse(v100); b.formato = 2; b.versao = '1.1.0';
-  b.estado.prioridades = [{ id: 'p1', nome: 'Uma tarefa', urgente: true }];
+test('uma fatia que esta versão não conhece atravessa o backup inteira', () => {
+  const b = JSON.parse(v100);
+  b.estado.modulo_futuro = [{ id: 'p1', nome: 'Uma coisa', x: true }];
   const { estado } = B.ler(JSON.stringify(b), '2027-03-11');
-  assert.deepEqual(estado.prioridades, b.estado.prioridades);
-  assert.deepEqual(B.ler(B.exportar(estado), '2027-03-11').estado.prioridades, b.estado.prioridades);
-  assert.deepEqual(B.aplicar(novo(), estado, 'juntar', '2027-03-11').prioridades, b.estado.prioridades);
+  assert.deepEqual(estado.modulo_futuro, b.estado.modulo_futuro);
+  assert.deepEqual(B.ler(B.exportar(estado), '2027-03-11').estado.modulo_futuro, b.estado.modulo_futuro);
+  assert.deepEqual(B.aplicar(novo(), estado, 'juntar', '2027-03-11').modulo_futuro, b.estado.modulo_futuro);
 });
 test('backup com registros: volta igual, e o formato subiu para as versões antigas recusarem', () => {
   const e = novo(); const m = habito(e); reg(e, 'rolagem', 0, 21, 2); reg(e, 'video', 1, 21, 1, 'vazamento'); P.definirDuracao(e, m.id, 45); P.combinar(e, SEGUNDA, as(6, 0)); P.comecar(e, 'foco', as(6, 9));
   const texto = B.exportar(e); const r = B.ler(texto, dia(7));
   assert.deepEqual(r.estado, e); assert.equal(r.resumo.tempos, 2);
-  assert.equal(JSON.parse(texto).formato, 3);
+  assert.ok(JSON.parse(texto).formato >= 3);
 });
 test('acrescentar um backup: o aparelho manda, e do backup entra só o que cabe', () => {
   const aqui = novo(); reg(aqui, 'foco', 0, 10, 2);

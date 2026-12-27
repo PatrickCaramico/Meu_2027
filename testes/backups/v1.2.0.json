@@ -1,0 +1,911 @@
+{
+ "app": "meu-2027",
+ "tipo": "backup",
+ "formato": 3,
+ "versao": "1.2.0",
+ "exportadoEm": "2027-03-10T22:10:00.000Z",
+ "estado": {
+  "formato": 3,
+  "criadoEm": "2027-01-04",
+  "alteradoEm": "2027-03-10T22:10:00.000Z",
+  "config": {
+   "tema": "escuro",
+   "backupEm": ""
+  },
+  "metas": [
+   {
+    "id": "2129ff299a61",
+    "tipo": "habito",
+    "area": "corpo",
+    "nome": "Fazer exercício",
+    "porque": "Ter mais disposição no dia a dia.",
+    "passo": "Separar a roupa na noite anterior.",
+    "prazo": "2027-12-31",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "vezes": 3,
+    "minimo": "Exercício de 20 minutos",
+    "dispensada": "",
+    "marcas": {
+     "2027-01-04": "feito",
+     "2027-01-06": "feito",
+     "2027-01-08": "feito",
+     "2027-01-11": "feito",
+     "2027-01-13": "feito",
+     "2027-01-15": "feito",
+     "2027-01-18": "feito",
+     "2027-01-20": "feito",
+     "2027-01-22": "minimo",
+     "2027-01-25": "feito",
+     "2027-01-27": "feito",
+     "2027-01-29": "feito",
+     "2027-02-01": "feito",
+     "2027-02-03": "feito",
+     "2027-02-05": "feito",
+     "2027-02-15": "feito",
+     "2027-02-17": "feito",
+     "2027-02-19": "feito",
+     "2027-02-22": "feito",
+     "2027-02-24": "feito",
+     "2027-02-26": "feito",
+     "2027-03-01": "feito",
+     "2027-03-03": "feito",
+     "2027-03-05": "minimo",
+     "2027-03-08": "feito"
+    },
+    "ajustes": {}
+   },
+   {
+    "id": "22a6177d7460",
+    "tipo": "habito",
+    "area": "mente",
+    "nome": "Ler antes de dormir",
+    "porque": "Desligar a cabeça.",
+    "passo": "",
+    "prazo": "2027-12-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "vezes": 5,
+    "minimo": "",
+    "dispensada": "",
+    "marcas": {
+     "2027-01-04": "feito",
+     "2027-01-05": "feito",
+     "2027-01-06": "feito",
+     "2027-01-07": "feito",
+     "2027-01-08": "feito",
+     "2027-01-11": "feito",
+     "2027-01-12": "feito",
+     "2027-01-13": "feito",
+     "2027-01-14": "feito",
+     "2027-01-15": "feito",
+     "2027-01-18": "feito",
+     "2027-01-19": "feito",
+     "2027-01-20": "feito",
+     "2027-01-21": "feito",
+     "2027-01-22": "feito",
+     "2027-01-25": "feito",
+     "2027-01-26": "feito",
+     "2027-01-27": "feito",
+     "2027-01-28": "feito",
+     "2027-01-29": "feito",
+     "2027-02-01": "feito",
+     "2027-02-02": "feito",
+     "2027-02-03": "feito",
+     "2027-02-04": "feito",
+     "2027-02-05": "feito",
+     "2027-02-08": "feito",
+     "2027-02-09": "feito",
+     "2027-02-10": "feito",
+     "2027-02-11": "feito",
+     "2027-02-12": "feito",
+     "2027-02-15": "feito",
+     "2027-02-16": "feito",
+     "2027-02-17": "feito",
+     "2027-02-18": "feito",
+     "2027-02-19": "feito",
+     "2027-02-22": "feito",
+     "2027-02-23": "feito",
+     "2027-02-24": "feito",
+     "2027-02-25": "feito",
+     "2027-02-26": "feito",
+     "2027-03-01": "feito",
+     "2027-03-02": "feito",
+     "2027-03-03": "feito",
+     "2027-03-04": "feito",
+     "2027-03-05": "feito"
+    },
+    "ajustes": {
+     "2027-03-08": 4
+    }
+   },
+   {
+    "id": "03d51b811477",
+    "tipo": "resultado",
+    "area": "dinheiro",
+    "nome": "Montar uma reserva",
+    "porque": "Dormir tranquilo quando aparecer um imprevisto.",
+    "passo": "Agendar a transferência do dia 5.",
+    "prazo": "2027-12-31",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "alvo": 6000,
+    "inicial": 0,
+    "unidade": "R$",
+    "historico": [
+     {
+      "data": "2027-01-04",
+      "valor": 0
+     },
+     {
+      "data": "2027-01-05",
+      "valor": 230
+     },
+     {
+      "data": "2027-01-19",
+      "valor": 460
+     },
+     {
+      "data": "2027-02-02",
+      "valor": 690
+     },
+     {
+      "data": "2027-02-16",
+      "valor": 920
+     },
+     {
+      "data": "2027-03-02",
+      "valor": 1150
+     }
+    ],
+    "atual": 1150
+   },
+   {
+    "id": "ce3b8595f45e",
+    "tipo": "projeto",
+    "area": "carreira",
+    "nome": "Terminar um curso",
+    "porque": "Abrir uma porta nova.",
+    "passo": "Assistir à aula 9.",
+    "prazo": "2027-06-30",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "etapas": [
+     {
+      "id": "e043e0f7dcd1",
+      "nome": "Escolher o curso",
+      "feitaEm": "2027-01-14"
+     },
+     {
+      "id": "f92e7c48aa4e",
+      "nome": "Primeira metade das aulas",
+      "feitaEm": "2027-02-14"
+     },
+     {
+      "id": "1273934fd5f0",
+      "nome": "Segunda metade das aulas",
+      "feitaEm": ""
+     },
+     {
+      "id": "445fadcd000c",
+      "nome": "Projeto final",
+      "feitaEm": ""
+     }
+    ]
+   },
+   {
+    "id": "a3d54fa5e9ce",
+    "tipo": "projeto",
+    "area": "canal",
+    "nome": "Publicar oito vídeos",
+    "porque": "",
+    "passo": "",
+    "prazo": "2027-08-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "etapas": [
+     {
+      "id": "6facddcec11e",
+      "nome": "Vídeo 1",
+      "feitaEm": ""
+     },
+     {
+      "id": "18c4419def83",
+      "nome": "Vídeo 2",
+      "feitaEm": ""
+     },
+     {
+      "id": "785c8074a427",
+      "nome": "Vídeo 3",
+      "feitaEm": ""
+     },
+     {
+      "id": "0ca45444d1d5",
+      "nome": "Vídeo 4",
+      "feitaEm": ""
+     },
+     {
+      "id": "4c6cc0e5b2ef",
+      "nome": "Vídeo 5",
+      "feitaEm": ""
+     },
+     {
+      "id": "263d60a63dd9",
+      "nome": "Vídeo 6",
+      "feitaEm": ""
+     },
+     {
+      "id": "86bf9fd3dcd3",
+      "nome": "Vídeo 7",
+      "feitaEm": ""
+     },
+     {
+      "id": "2238337e2a5a",
+      "nome": "Vídeo 8",
+      "feitaEm": ""
+     }
+    ]
+   },
+   {
+    "id": "673cef401577",
+    "tipo": "resultado",
+    "area": "casa",
+    "nome": "Almoços em família",
+    "porque": "",
+    "passo": "",
+    "prazo": "2027-12-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "alvo": 24,
+    "inicial": 0,
+    "unidade": "almoços",
+    "historico": [
+     {
+      "data": "2027-01-04",
+      "valor": 0
+     }
+    ],
+    "atual": 0
+   },
+   {
+    "id": "3bac1b8f3bf6",
+    "tipo": "limite",
+    "area": "lazer",
+    "nome": "Menos tela à noite",
+    "porque": "",
+    "passo": "",
+    "prazo": "",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "maximo": 5,
+    "periodo": "semana",
+    "unidade": "horas",
+    "usos": [
+     {
+      "id": "e05e6c3498a7",
+      "data": "2027-03-09",
+      "valor": 2
+     }
+    ]
+   }
+  ],
+  "rotas": [
+   {
+    "id": "11c2698a7234",
+    "meta": "22a6177d7460",
+    "origem": "furei",
+    "criadaEm": "2027-03-10",
+    "data": "2027-03-11",
+    "hora": 1170,
+    "fazer": "Ler 2 páginas",
+    "passos": [
+     "Imprevisto acontece. O horário novo já desvia dele.",
+     "Faça a parte pequena: Ler 2 páginas.",
+     "O que ficou para trás não se soma ao próximo dia."
+    ],
+    "motivo": "imprevisto",
+    "remarcada": 0,
+    "situacao": "aberta",
+    "fechadaEm": ""
+   }
+  ],
+  "abertura": {
+   "feita": true,
+   "passo": 3,
+   "conquistar": "Uma reserva que me deixe tranquilo e um curso terminado.",
+   "reduzir": "Tela até tarde.",
+   "ser": "Alguém com mais energia e menos pressa."
+  },
+  "revisoes": [
+   {
+    "id": "semana:2027-02-22",
+    "tipo": "semana",
+    "chave": "2027-02-22",
+    "feitaEm": "2027-02-28",
+    "passo": 0,
+    "avancei": "Terminei a primeira metade do curso.",
+    "furou": "",
+    "foco": "Dormir mais cedo.",
+    "motivos": {}
+   },
+   {
+    "id": "mes:2027-02",
+    "tipo": "mes",
+    "chave": "2027-02",
+    "feitaEm": "2027-03-01",
+    "areas": {
+     "dinheiro": {
+      "nota": 3,
+      "texto": ""
+     },
+     "corpo": {
+      "nota": 4,
+      "texto": "Voltei depois da semana parada."
+     },
+     "carreira": {
+      "nota": 0,
+      "texto": ""
+     },
+     "canal": {
+      "nota": 0,
+      "texto": ""
+     },
+     "casa": {
+      "nota": 0,
+      "texto": ""
+     },
+     "mente": {
+      "nota": 0,
+      "texto": ""
+     },
+     "lazer": {
+      "nota": 0,
+      "texto": ""
+     }
+    }
+   }
+  ],
+  "conquistas": [
+   {
+    "id": "2129ff299a61:primeira",
+    "titulo": "Primeira vez",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-04",
+    "oculta": false
+   },
+   {
+    "id": "22a6177d7460:primeira",
+    "titulo": "Primeira vez",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-04",
+    "oculta": false
+   },
+   {
+    "id": "ce3b8595f45e:parte-25",
+    "titulo": "25% do caminho",
+    "detalhe": "Terminar um curso",
+    "area": "carreira",
+    "data": "2027-01-14",
+    "oculta": false
+   },
+   {
+    "id": "22a6177d7460:vezes-10",
+    "titulo": "10 vezes",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-15",
+    "oculta": false
+   },
+   {
+    "id": "2129ff299a61:vezes-10",
+    "titulo": "10 vezes",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-25",
+    "oculta": false
+   },
+   {
+    "id": "2129ff299a61:semanas-4",
+    "titulo": "4 semanas de sequência",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-29",
+    "oculta": false
+   },
+   {
+    "id": "22a6177d7460:semanas-4",
+    "titulo": "4 semanas de sequência",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-29",
+    "oculta": false
+   },
+   {
+    "id": "22a6177d7460:vezes-25",
+    "titulo": "25 vezes",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-02-05",
+    "oculta": false
+   },
+   {
+    "id": "ce3b8595f45e:parte-50",
+    "titulo": "50% do caminho",
+    "detalhe": "Terminar um curso",
+    "area": "carreira",
+    "data": "2027-02-14",
+    "oculta": false
+   }
+  ],
+  "carta": {
+   "texto": "Oi. Se você está lendo isto em dezembro, chegamos.\n\nEspero que a reserva exista e que o curso tenha acabado. Mais do que isso, espero que você tenha voltado todas as vezes em que parou.",
+   "em": "2027-01-06"
+  },
+  "tempo": {
+   "categorias": [
+    {
+     "id": "foco",
+     "nome": "Foco e trabalho",
+     "cor": "azul",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "estudo",
+     "nome": "Estudo",
+     "cor": "roxo",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "projeto",
+     "nome": "Projeto pessoal",
+     "cor": "verde",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "canal",
+     "nome": "Canal e criação",
+     "cor": "rosa",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "casa",
+     "nome": "Casa e família",
+     "cor": "ambar",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "descanso",
+     "nome": "Descanso merecido",
+     "cor": "ciano",
+     "intencao": "intencional",
+     "arquivada": false
+    },
+    {
+     "id": "jogo",
+     "nome": "Jogo",
+     "cor": "verde",
+     "intencao": "neutra",
+     "arquivada": false
+    },
+    {
+     "id": "video",
+     "nome": "Vídeo e filme",
+     "cor": "azul",
+     "intencao": "neutra",
+     "arquivada": false
+    },
+    {
+     "id": "rolagem",
+     "nome": "Rolagem e redes",
+     "cor": "coral",
+     "intencao": "vazamento",
+     "arquivada": false
+    },
+    {
+     "id": "espera",
+     "nome": "Espera",
+     "cor": "roxo",
+     "intencao": "neutra",
+     "arquivada": false
+    },
+    {
+     "id": "tarefa",
+     "nome": "Tarefa chata",
+     "cor": "ambar",
+     "intencao": "neutra",
+     "arquivada": false
+    }
+   ],
+   "registros": [
+    {
+     "id": "218b82fbc55e",
+     "cat": "foco",
+     "de": 1803902400000,
+     "ate": 1803913200000
+    },
+    {
+     "id": "8b0432b8b69b",
+     "cat": "espera",
+     "de": 1803913200000,
+     "ate": 1803915000000
+    },
+    {
+     "id": "7945d3fa2b55",
+     "cat": "foco",
+     "de": 1803918600000,
+     "ate": 1803927600000
+    },
+    {
+     "id": "cf3dbf248e84",
+     "cat": "tarefa",
+     "de": 1803931200000,
+     "ate": 1803933900000
+    },
+    {
+     "id": "93d0a5729b92",
+     "cat": "casa",
+     "de": 1803934800000,
+     "ate": 1803938400000
+    },
+    {
+     "id": "ded23afc6f8b",
+     "cat": "rolagem",
+     "de": 1803947400000,
+     "ate": 1803951900000
+    },
+    {
+     "id": "0c591c89e5d0",
+     "cat": "foco",
+     "de": 1803988800000,
+     "ate": 1803999600000
+    },
+    {
+     "id": "734fda04ced8",
+     "cat": "espera",
+     "de": 1803999600000,
+     "ate": 1804001400000
+    },
+    {
+     "id": "1041c7f6d1c7",
+     "cat": "foco",
+     "de": 1804005000000,
+     "ate": 1804015800000
+    },
+    {
+     "id": "111ae023798f",
+     "cat": "tarefa",
+     "de": 1804017600000,
+     "ate": 1804020300000
+    },
+    {
+     "id": "135c97c04f0a",
+     "cat": "casa",
+     "de": 1804021200000,
+     "ate": 1804024800000
+    },
+    {
+     "id": "378e2767b31f",
+     "cat": "rolagem",
+     "de": 1804032000000,
+     "ate": 1804036500000
+    },
+    {
+     "id": "522e604a617c",
+     "cat": "foco",
+     "de": 1804075200000,
+     "ate": 1804086000000
+    },
+    {
+     "id": "434ac5f6988c",
+     "cat": "espera",
+     "de": 1804086000000,
+     "ate": 1804087800000
+    },
+    {
+     "id": "e35865533035",
+     "cat": "foco",
+     "de": 1804091400000,
+     "ate": 1804104000000
+    },
+    {
+     "id": "30575b0f43e9",
+     "cat": "tarefa",
+     "de": 1804104000000,
+     "ate": 1804106700000
+    },
+    {
+     "id": "b1e4ac34adab",
+     "cat": "casa",
+     "de": 1804107600000,
+     "ate": 1804111200000
+    },
+    {
+     "id": "e603c54a50ad",
+     "cat": "rolagem",
+     "de": 1804120200000,
+     "ate": 1804124700000
+    },
+    {
+     "id": "06e113e0322d",
+     "cat": "foco",
+     "de": 1804161600000,
+     "ate": 1804172400000
+    },
+    {
+     "id": "09ab3e4d863c",
+     "cat": "espera",
+     "de": 1804172400000,
+     "ate": 1804174200000
+    },
+    {
+     "id": "0defc201a450",
+     "cat": "foco",
+     "de": 1804177800000,
+     "ate": 1804186800000
+    },
+    {
+     "id": "19d367592d93",
+     "cat": "tarefa",
+     "de": 1804190400000,
+     "ate": 1804193100000
+    },
+    {
+     "id": "82aaeee24533",
+     "cat": "casa",
+     "de": 1804194000000,
+     "ate": 1804197600000
+    },
+    {
+     "id": "433872768810",
+     "cat": "rolagem",
+     "de": 1804204800000,
+     "ate": 1804209300000
+    },
+    {
+     "id": "5c08aaec7f31",
+     "cat": "foco",
+     "de": 1804248000000,
+     "ate": 1804258800000
+    },
+    {
+     "id": "a3154be24dd4",
+     "cat": "espera",
+     "de": 1804258800000,
+     "ate": 1804260600000
+    },
+    {
+     "id": "592c5f2add02",
+     "cat": "foco",
+     "de": 1804264200000,
+     "ate": 1804275000000
+    },
+    {
+     "id": "e087117fd239",
+     "cat": "tarefa",
+     "de": 1804276800000,
+     "ate": 1804279500000
+    },
+    {
+     "id": "f7b815312d2b",
+     "cat": "casa",
+     "de": 1804280400000,
+     "ate": 1804284000000
+    },
+    {
+     "id": "34648a4bb8cb",
+     "cat": "rolagem",
+     "de": 1804293000000,
+     "ate": 1804297500000
+    },
+    {
+     "id": "756350ae7686",
+     "cat": "casa",
+     "de": 1804338000000,
+     "ate": 1804347000000
+    },
+    {
+     "id": "0b5ac719f418",
+     "cat": "canal",
+     "de": 1804352400000,
+     "ate": 1804359600000
+    },
+    {
+     "id": "61528987ddcf",
+     "cat": "descanso",
+     "de": 1804361400000,
+     "ate": 1804368600000
+    },
+    {
+     "id": "5107a0e38f0e",
+     "cat": "jogo",
+     "de": 1804374000000,
+     "ate": 1804379400000
+    },
+    {
+     "id": "18ad991d770a",
+     "cat": "rolagem",
+     "de": 1804381200000,
+     "ate": 1804390200000
+    },
+    {
+     "id": "593dffaf01a8",
+     "cat": "casa",
+     "de": 1804424400000,
+     "ate": 1804433400000
+    },
+    {
+     "id": "b558d93be3a9",
+     "cat": "canal",
+     "de": 1804438800000,
+     "ate": 1804446000000
+    },
+    {
+     "id": "5ca0d34b7779",
+     "cat": "descanso",
+     "de": 1804447800000,
+     "ate": 1804455000000
+    },
+    {
+     "id": "607cc12be911",
+     "cat": "jogo",
+     "de": 1804460400000,
+     "ate": 1804465800000
+    },
+    {
+     "id": "eaebae1efa52",
+     "cat": "rolagem",
+     "de": 1804467600000,
+     "ate": 1804476600000
+    },
+    {
+     "id": "8357d82d13dd",
+     "cat": "foco",
+     "de": 1804507200000,
+     "ate": 1804518000000
+    },
+    {
+     "id": "d29f0454a800",
+     "cat": "espera",
+     "de": 1804518000000,
+     "ate": 1804519800000
+    },
+    {
+     "id": "ea5e84455525",
+     "cat": "foco",
+     "de": 1804523400000,
+     "ate": 1804534200000
+    },
+    {
+     "id": "6b0b728d98de",
+     "cat": "tarefa",
+     "de": 1804536000000,
+     "ate": 1804538700000
+    },
+    {
+     "id": "5f6238a2c1a2",
+     "cat": "casa",
+     "de": 1804539600000,
+     "ate": 1804543200000
+    },
+    {
+     "id": "90d9f2d803e3",
+     "cat": "rolagem",
+     "de": 1804550400000,
+     "ate": 1804552200000
+    },
+    {
+     "id": "ba04acbfef1f",
+     "cat": "foco",
+     "de": 1804593600000,
+     "ate": 1804604400000
+    },
+    {
+     "id": "c765311f0881",
+     "cat": "espera",
+     "de": 1804604400000,
+     "ate": 1804606200000
+    },
+    {
+     "id": "33efc3d851d9",
+     "cat": "foco",
+     "de": 1804609800000,
+     "ate": 1804622400000
+    },
+    {
+     "id": "72c1ee770e32",
+     "cat": "tarefa",
+     "de": 1804622400000,
+     "ate": 1804625100000
+    },
+    {
+     "id": "97beaceeb05a",
+     "cat": "casa",
+     "de": 1804626000000,
+     "ate": 1804629600000
+    },
+    {
+     "id": "90466d7e507b",
+     "cat": "rolagem",
+     "de": 1804638600000,
+     "ate": 1804640400000
+    },
+    {
+     "id": "e1a25bbc06ba",
+     "cat": "foco",
+     "de": 1804680000000,
+     "ate": 1804690800000
+    },
+    {
+     "id": "c1dfe07cde5a",
+     "cat": "espera",
+     "de": 1804690800000,
+     "ate": 1804692600000
+    },
+    {
+     "id": "5e1a563637e8",
+     "cat": "foco",
+     "de": 1804696200000,
+     "ate": 1804705200000
+    },
+    {
+     "id": "a2273b3f2df0",
+     "cat": "tarefa",
+     "de": 1804708800000,
+     "ate": 1804711500000
+    },
+    {
+     "id": "e6d3d6652fd2",
+     "cat": "casa",
+     "de": 1804712400000,
+     "ate": 1804716000000
+    }
+   ],
+   "aberto": {
+    "cat": "casa",
+    "de": 1804716000000
+   },
+   "duracoes": {
+    "2129ff299a61": 60,
+    "ce3b8595f45e": 45
+   },
+   "experimentos": [
+    {
+     "id": "2027-03-08",
+     "semana": "2027-03-08",
+     "cat": "rolagem",
+     "antes": 645,
+     "alvo": 630,
+     "dias": 7
+    }
+   ]
+  }
+ }
+}
