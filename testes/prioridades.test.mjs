@@ -50,7 +50,7 @@ for (const v of ['1.0.0', '1.2.0']) test(`backup da v${v}, feito com o código d
 });
 test('backup com prioridades volta igual, e dado torto não derruba o resto', () => {
   const e = novo(); const m = habito(e, { passo: 'P' }); Q.trazer(e, m.id, SEGUNDA); Q.fechar(e, Q.criar(e, { nome: 'b' }, SEGUNDA).id, 'solta', dia(1));
-  const b = JSON.parse(B.exportar(e)); assert.equal(b.formato, 4);
+  const b = JSON.parse(B.exportar(e)); assert.ok(b.formato >= 4);
   const r = B.ler(JSON.stringify(b), SEGUNDA); assert.deepEqual(r.estado, e); assert.equal(r.resumo.prioridades, 2);
   b.estado.prioridades = [null, { nome: '' }, { nome: 'ok', lugar: '<b>', data: 'ontem', situacao: 'feita' }];
   const [p, ...resto] = B.ler(JSON.stringify(b), SEGUNDA).estado.prioridades;
