@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- O próprio navegador garante a promessa: a página só fala com este endereço. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: blob: data:; style-src 'self' file: 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Meu 2027</title>
+<meta name="description" content="Objetivos, hábitos e sonhos para 2027, com uma rota de volta para quando algo fura.">
+<meta name="theme-color" content="#0a0b1a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Meu 2027">
+<meta property="og:description" content="Objetivos, hábitos e sonhos para 2027, com uma rota de volta para quando algo fura.">
+<meta property="og:image" content="https://patrickcaramico.github.io/Meu_2027/icones/compartilhar.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#tela" data-acao="ir-conteudo">Ir para o conteúdo</a>
+<header id="topo">
+  <a class="marca-app" href="#hoje"><svg viewBox="0 0 32 32" aria-hidden="true"><circle class="l1" cx="16" cy="16" r="12.5" stroke-dasharray="54 24.5"/><path class="l2" d="M9 14h3.5c3.5 0 2.5 6 5 6s1.5-6 5-6"/></svg><span>Meu 2027</span></a>
+  <button type="button" id="versao" data-acao="versoes" data-foco="versoes" aria-haspopup="dialog"></button>
+  <div><button type="button" class="b-i" id="desfazer" data-acao="desfazer" aria-label="Desfazer a última ação" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-4.5 4.5L9 16M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></svg></button>
+  <a class="b-i" id="ajustes" href="#ajustes" aria-label="Ajustes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8.5M17.5 7H20M4 17h2.5M11.5 17H20M15 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M9 14.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></svg></a></div>
+</header>
+<nav id="menu" aria-label="Principal"></nav>
+<main id="tela" tabindex="-1"></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript><p>O Meu 2027 precisa de JavaScript para funcionar. Nada é enviado para fora do seu navegador.</p></noscript>
+<script src="js/texto.js"></script>
+<script src="js/datas.js"></script>
+<script src="js/modelo.js"></script>
+<script src="js/areas.js"></script>
+<script src="js/ritmo.js"></script>
+<script src="js/habitos.js"></script>
+<script src="js/metas.js"></script>
+</body>
+</html>
