@@ -18,7 +18,7 @@
     const lidas = Array.isArray(b.estado.metas) ? b.estado.metas.length : 0;
     return {
       estado,
-      resumo: { exportadoEm: typeof b.exportadoEm === 'string' && D.valida(b.exportadoEm.slice(0, 10)) ? b.exportadoEm.slice(0, 10) : '', alteradoEm: estado.alteradoEm, metas: estado.metas.length, revisoes: estado.revisoes.filter((r) => r.feitaEm).length, conquistas: estado.conquistas.filter((c) => !c.oculta).length, tempos: estado.tempo.registros.length, descartadas: lidas - estado.metas.length }
+      resumo: { exportadoEm: typeof b.exportadoEm === 'string' && D.valida(b.exportadoEm.slice(0, 10)) ? b.exportadoEm.slice(0, 10) : '', alteradoEm: estado.alteradoEm, metas: estado.metas.length, revisoes: estado.revisoes.filter((r) => r.feitaEm).length, conquistas: estado.conquistas.filter((c) => !c.oculta).length, tempos: estado.tempo.registros.length, prioridades: estado.prioridades.length, descartadas: lidas - estado.metas.length }
     };
   }
   /** O backup foi feito antes da última mudança deste aparelho? */
@@ -31,6 +31,6 @@
     return e;
   }
   /** Já faz tempo que o que está aqui não é guardado em outro lugar? */
-  const vencido = (e, hoje) => (e.metas.some((m) => !m.exemplo) || e.tempo.registros.length > 0) && D.dif(e.config.backupEm || e.criadoEm, hoje) >= AVISO_DIAS;
+  const vencido = (e, hoje) => (e.metas.some((m) => !m.exemplo) || e.tempo.registros.length > 0 || e.prioridades.length > 0) && D.dif(e.config.backupEm || e.criadoEm, hoje) >= AVISO_DIAS;
   M27.backup = { exportar, ler, maisAntigo, aplicar, vencido };
 })();
