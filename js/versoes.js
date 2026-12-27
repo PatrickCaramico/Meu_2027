@@ -37,6 +37,10 @@ globalThis.M27_VERSOES = [
     "d": "com marcos automáticos e os seus, e uma carta para dezembro de 2027."
    },
    {
+    "t": "Seus dados ficam com você:",
+    "d": "sem conta e sem servidor, com backup em JSON para baixar e restaurar."
+   },
+   {
     "t": "Instala no celular e funciona sem internet.",
     "d": "Tema escuro, claro ou o do sistema."
    }

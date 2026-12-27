@@ -12,4 +12,5 @@ Primeira versão.
 - **Cinco conselhos guiados:** furei, estou sem tempo, perdi a motivação, meta atrasada e quero desistir. Regras fixas, sem inteligência artificial.
 - **Revisões:** a da semana em três passos e a do mês por área, com histórico.
 - **Parede de conquistas** com marcos automáticos e os seus, e uma **carta** para dezembro de 2027.
+- **Seus dados ficam com você:** sem conta e sem servidor, com backup em JSON para baixar e restaurar.
 - **Instala no celular e funciona sem internet.** Tema escuro, claro ou o do sistema.
