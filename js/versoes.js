@@ -1,6 +1,36 @@
 /* Gerado do CHANGELOG.md por npm run marca. Não edite à mão. */
 globalThis.M27_VERSOES = [
  {
+  "versao": "1.3.0",
+  "data": "27/12/2026",
+  "mudancas": [
+   {
+    "t": "Anote primeiro, decida depois:",
+    "d": "uma linha por coisa, sem pensar em ordem. Um toque diz se ela é para fazer agora, dar uma data, encurtar ou soltar."
+   },
+   {
+    "t": "Soltar também é decidir:",
+    "d": "o que não importa sai da sua cabeça, fica no histórico e pode voltar."
+   },
+   {
+    "t": "A data puxa sozinha:",
+    "d": "o que importa passa para Fazer agora dois dias antes, sem mudar a sua escolha."
+   },
+   {
+    "t": "Ligada às metas:",
+    "d": "traga os próximos passos que você já escreveu e veja de qual meta cada coisa faz parte."
+   },
+   {
+    "t": "Na tela Hoje:",
+    "d": "até três prioridades para agora, com conclusão em um toque e desfazer."
+   },
+   {
+    "t": "Backup:",
+    "d": "os da 1.0.0 e da 1.2.0 continuam entrando. Um backup feito aqui pede a versão 1.3.0 ou mais nova. O número 1.1.0 não foi usado."
+   }
+  ]
+ },
+ {
   "versao": "1.2.0",
   "data": "27/12/2026",
   "mudancas": [

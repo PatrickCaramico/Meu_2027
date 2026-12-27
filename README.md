@@ -31,6 +31,16 @@ São regras fixas, escritas em [`js/conselhos.js`](js/conselhos.js). Não há in
 
 **Como a sequência conta:** ela soma semanas cumpridas. Uma semana incompleta ou em branco só pausa a contagem. Depois de duas semanas em branco seguidas ela recomeça, e a sua melhor sequência e o total continuam guardados.
 
+## Prioridades
+
+Anote o que está na cabeça, uma coisa por vez. Depois, um toque diz onde cada uma fica: **Fazer agora**, **Dar uma data**, **Encurtar ou passar adiante** ou **Soltar**.
+
+<img src="docs/celular-prioridades.webp" alt="Matriz de prioridades: anotar, decidir o lugar e a lista para fazer agora" width="265">
+
+- **A data puxa sozinha:** o que importa entra em *Fazer agora* dois dias antes.
+- **Ligada às metas:** traga os próximos passos já escritos nelas, sem digitar de novo.
+- **Soltar é uma decisão,** não um fracasso. Fica no histórico e dá para reabrir.
+
 ## Pra onde foi meu tempo?
 
 Um registro livre do dia inteiro, para olhar sem culpa. Dê play no que está fazendo e, quando mudar, toque na próxima atividade: a anterior fecha no mesmo instante.
@@ -88,6 +98,7 @@ Não há build: edite e recarregue. Para usar sem publicar, baixe o repositório
 | `js/modelo.js` | Formato dos dados: cada módulo registra a sua fatia |
 | `js/metas.js`, `js/ritmo.js`, `js/habitos.js` | Metas, ritmo necessário e projeção, semanas e sequência |
 | `js/recuperacao.js`, `js/conselhos.js` | Rota de volta e os cinco conselhos |
+| `js/prioridades.js` | A matriz: lugares, datas e ligação com as metas |
 | `js/tempo.js` | Registros de tempo, divisão por dia, totais, comparação com as metas e experimento |
 | `js/revisoes.js`, `js/conquistas.js`, `js/abertura.js`, `js/backup.js` | Revisões, parede e carta, as três perguntas, exportar e importar |
 | `js/loja.js`, `js/app.js`, `js/ui.js`, `js/tela-*.js` | Gravação e desfazer, navegação, peças e telas |
@@ -96,7 +107,7 @@ Não há build: edite e recarregue. Para usar sem publicar, baixe o repositório
 
 ```bash
 npm install           # uma vez, só para os testes
-npm test              # lógica: ritmo, sequência, modo recuperação, tempo, revisões, backup, contraste
+npm test              # lógica: ritmo, sequência, modo recuperação, prioridades, tempo, revisões, backup, contraste
 npm run navegador     # fluxos reais, acessibilidade (axe), sem internet e atualização
 npm run servir        # http://localhost:8080
 npm run marca         # depois de mudar qualquer arquivo do app ou o CHANGELOG
@@ -109,19 +120,19 @@ Na primeira vez, `npx playwright install chromium` baixa o navegador dos testes.
 Um módulo novo é um arquivo em `js/`, com uma linha no `index.html`, e entra por quatro portas, sem mexer nos outros:
 
 ```js
-M27.modelo.fatia('prioridades', { inicial: () => [], limpar: (bruto) => [], juntar: (aqui, backup) => aqui }); // salvo, exportado e importado
-M27.app.registrar('prioridades', { titulo: 'Prioridades', menu: { nome: 'Prioridades', icone: 'alvo', ordem: 35 }, desenhar: (estado, op) => '<h1 tabindex="-1">…</h1>' });
-M27.app.cartao({ ordem: 35, lado: 'principal', desenhar: (estado, op) => '' }); // um bloco na tela Hoje
-M27.app.passo({ titulo: 'Prioridades', convite: 'Rever prioridades (opcional)', existe: (estado, segunda, op) => true, desenhar: (estado, segunda, op) => '', resumo: (estado, segunda, op) => '' }); // um passo opcional no fim da revisão da semana
+M27.modelo.fatia('assinaturas', { inicial: () => [], limpar: (bruto) => [], juntar: (aqui, backup) => aqui }); // salvo, exportado e importado
+M27.app.registrar('assinaturas', { titulo: 'Assinaturas', menu: { nome: 'Assinaturas', icone: 'dinheiro', ordem: 36 }, desenhar: (estado, op) => '<h1 tabindex="-1">…</h1>' });
+M27.app.cartao({ ordem: 36, lado: 'principal', desenhar: (estado, op) => '' }); // um bloco na tela Hoje
+M27.app.passo({ titulo: 'Assinaturas', convite: 'Rever assinaturas (opcional)', existe: (estado, segunda, op) => true, desenhar: (estado, segunda, op) => '', resumo: (estado, segunda, op) => '' }); // um passo opcional no fim da revisão da semana
 ```
 
-Com mais de cinco telas, o menu do celular passa a mostrar "Mais". Ao criar uma fatia, suba `FORMATO` em `js/modelo.js`, para uma versão antiga não importar um backup que ela não entende. O formato 2 está reservado para as prioridades. Uma fatia que a versão atual não conhece atravessa a importação e a exportação inteira.
+Com mais de cinco telas, o menu do celular passa a mostrar "Mais". Ao criar uma fatia, suba `FORMATO` em `js/modelo.js`, para uma versão antiga não importar um backup que ela não entende. Uma fatia que a versão atual não conhece atravessa a importação e a exportação inteira.
 
 Para lançar uma versão, suba o número em `package.json` e `js/modelo.js`, escreva no `CHANGELOG.md`, rode `npm run marca` e crie a tag `vX.Y.Z`.
 
 ## Próximos passos
 
-- Matriz de prioridades e assinaturas.
+- Assinaturas.
 
 ## Licença
 

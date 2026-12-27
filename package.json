@@ -1,6 +1,6 @@
 {
   "name": "meu-2027",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Meu 2027: painel pessoal de objetivos e sonhos, com rota de volta para quando algo fura, em HTML, CSS e JavaScript puro",
   "private": true,
   "license": "MIT",
