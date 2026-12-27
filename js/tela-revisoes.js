@@ -47,15 +47,16 @@
   const area = (nomeCampo, rotulo, valor, linhas = 4) => `<div class="campo"><label for="r-${esc(nomeCampo)}">${esc(rotulo)}</label><textarea id="r-${esc(nomeCampo)}" name="${esc(nomeCampo)}" rows="${linhas}" maxlength="2000">${esc(valor)}</textarea></div>`;
 
   function semanal(e, r, op) {
-    const f = R.daSemana(e, r.chave, op.hoje); const n = r.passo;
-    const miolo = [
+    const extras = app.passos.filter((p) => p.existe(e, r.chave, op)); const titulos = [...PASSOS, ...extras.map((p) => p.titulo)];
+    const f = R.daSemana(e, r.chave, op.hoje); const n = Math.min(r.passo, titulos.length - 1); const extra = extras[n - PASSOS.length]; const proximo = extras[n + 1 - PASSOS.length];
+    const miolo = extra ? '' : [
       () => `${itens(f.avancos, 'Nenhum registro nesta semana. Se algo andou fora do app, escreva abaixo.')}${area('avancei', 'O que mais valeu a pena?', r.avancei)}`,
       () => `${f.furos.length ? `<ul class="furos">${f.furos.map((x) => `<li><div><b>${esc(x.nome)}</b><small>${esc(x.texto)}</small></div><label><span class="so-leitor">Por que ${esc(x.nome)} furou?</span><select name="motivo|${x.id}">${opcoes({ '': 'Por quê?', ...R.MOTIVOS }, r.motivos[x.id] || '')}</select></label></li>`).join('')}</ul>` : '<p class="obs">Nada furou nos seus registros.</p>'}${area('furou', 'O que atrapalhou, e o que ajudaria?', r.furou)}<p class="dica">Aqui é para entender, não para cobrar. Nada disso se soma à próxima semana.</p>`,
       () => { const ativas = metas.ativas(e); return `${ativas.length ? `<fieldset class="focos"><legend>Até ${metas.MAX_FOCO} metas em foco</legend>${ativas.map((m) => `<button type="button" class="b" ${acao('focar', { id: m.id, v: m.foco ? 0 : 1 })} aria-pressed="${m.foco}">${selo(m.area)}<span>${esc(m.nome)}</span></button>`).join('')}</fieldset>` : ''}${area('foco', 'Uma frase para guiar a próxima semana', r.foco, 3)}`; }
     ][n]();
-    return `<div class="fluxo largo"><div class="passos" role="progressbar" aria-label="Progresso da revisão" aria-valuemin="0" aria-valuemax="3" aria-valuenow="${n}">${PASSOS.map((_, k) => `<i class="${k < n ? 'feito' : k === n ? 'aqui' : ''}"></i>`).join('')}</div><p class="conta">${nomeSemana(r.chave)}</p><h1 tabindex="-1">${PASSOS[n]}</h1>
-      <form id="revisao" data-tipo="semana" data-chave="${r.chave}" class="painel">${miolo}</form>
-      <div class="linha">${n < 2 ? botao('Continuar', 'revisao-passo', { n: n + 1 }, { classe: 'forte grande' }) : botao('Concluir revisão', 'revisao-fim', {}, { classe: 'forte grande', icone: 'ok' })}${n ? botao('Voltar', 'revisao-passo', { n: n - 1 }, { classe: 'sutil', icone: 'voltar' }) : elo('Sair', 'revisoes', { classe: 'sutil', icone: 'voltar' })}</div></div>`;
+    return `<div class="fluxo largo"><div class="passos" role="progressbar" aria-label="Progresso da revisão" aria-valuemin="0" aria-valuemax="${titulos.length}" aria-valuenow="${n}">${titulos.map((_, k) => `<i class="${k < n ? 'feito' : k === n ? 'aqui' : ''}"></i>`).join('')}</div><p class="conta">${nomeSemana(r.chave)}</p><h1 tabindex="-1">${titulos[n]}</h1>
+      <form id="revisao" data-tipo="semana" data-chave="${r.chave}"${extra ? '' : ' class="painel"'}>${miolo}</form>${extra ? extra.desenhar(e, r.chave, op) : ''}
+      <div class="linha">${n < 2 ? botao('Continuar', 'revisao-passo', { n: n + 1 }, { classe: 'forte grande' }) : botao('Concluir revisão', 'revisao-fim', {}, { classe: 'forte grande', icone: 'ok' }) + (proximo ? botao(proximo.convite, 'revisao-passo', { n: n + 1 }, { classe: 'grande' }) : '')}${n ? botao('Voltar', 'revisao-passo', { n: n - 1 }, { classe: 'sutil', icone: 'voltar' }) : elo('Sair', 'revisoes', { classe: 'sutil', icone: 'voltar' })}</div></div>`;
   }
   function mensal(e, r, op) {
     return `<div class="fluxo largo"><h1 tabindex="-1">Revisão de ${D.nomeMes(r.chave)}</h1><p class="obs">Passe só pelas áreas que importaram. As outras podem ficar em branco.</p>
@@ -92,7 +93,7 @@
       if (tipo === 'semana') {
         const f = R.daSemana(e, chave, op.hoje);
         const motivos = Object.entries(r.motivos).map(([id, v]) => { const m = metas.achar(e, id); return m && `${m.nome}: ${R.MOTIVOS[v].toLowerCase()}`; }).filter(Boolean);
-        corpo = `<section class="painel"><h2>Avanços</h2>${itens(f.avancos, 'Sem registros.')}${r.avancei ? `<p class="obs">${esc(r.avancei)}</p>` : ''}</section><section class="painel"><h2>Furos</h2>${motivos.length ? itens(motivos, '') : ''}<p class="obs">${r.furou ? esc(r.furou) : motivos.length ? '' : 'Sem anotações.'}</p></section><section class="painel">${bloco('Foco escolhido', r.foco)}</section>`;
+        corpo = `<section class="painel"><h2>Avanços</h2>${itens(f.avancos, 'Sem registros.')}${r.avancei ? `<p class="obs">${esc(r.avancei)}</p>` : ''}</section><section class="painel"><h2>Furos</h2>${motivos.length ? itens(motivos, '') : ''}<p class="obs">${r.furou ? esc(r.furou) : motivos.length ? '' : 'Sem anotações.'}</p></section><section class="painel">${bloco('Foco escolhido', r.foco)}</section>${app.passos.filter((p) => p.existe(e, chave, op)).map((p) => p.resumo(e, chave, op)).join('')}`;
       } else {
         const com = Object.entries(r.areas).filter(([, a]) => a.nota || a.texto);
         corpo = com.length ? com.map(([k, a]) => `<section class="painel area-mes" data-cor="${AREAS[k].cor}"><h2>${selo(k)}${AREAS[k].nome}${a.nota ? ` <small>${R.NOTAS[a.nota]}</small>` : ''}</h2><p class="obs">${a.texto ? esc(a.texto) : 'Sem anotações.'}</p></section>`).join('') : '<p class="obs">Sem anotações neste mês.</p>';

@@ -1,9 +1,10 @@
-/* Meu 2027: o cronômetro na tela Hoje, a tela Tempo com o dia e as categorias, e as janelas de registro. */
+/* Meu 2027: o cronômetro na tela Hoje, a tela Tempo com o dia, a semana e as categorias, e as janelas de registro. */
 (function () {
   'use strict';
   const M27 = (globalThis.M27 = globalThis.M27 || {});
   const { ui, app, loja, tempo: P, datas: D } = M27;
   const { esc, $, $$, ico, acao, botao, elo, vazio, opcoes, escolha, campo, janela, mostrarErros } = ui;
+  const RELATORIO = () => M27.relatorioTempo;
 
   /* ---------- Horários em campos ---------- */
   /** Instante no formato do campo de data e hora, no fuso do aparelho. */
@@ -35,17 +36,17 @@
     return `${topo}<div class="atalhos" role="group" aria-label="${a ? 'Trocar de categoria' : 'Começar em uma categoria'}">${lista.map((c) => atalho(e, c)).join('')}</div>
       <div class="linha">${botao('Fui sugado', 'tempo-depois', { modo: 'sugado' }, { icone: 'sugado' })}${todas ? botao('Registrar algo que já fiz', 'tempo-depois', { modo: 'feito' }, { icone: 'mais' }) : elo('Ver o dia', 'tempo', { classe: 'sutil' })}</div>`;
   }
-  app.cartao({ ordem: 15, lado: 'principal', desenhar: (e, op) => `<section class="painel" id="cronometro"><h2>Pra onde foi meu tempo?</h2>${cronometro(e, op)}</section>` });
+  app.cartao({ ordem: 15, lado: 'principal', desenhar: (e, op) => `<section class="painel" id="cronometro"><h2>Pra onde foi meu tempo?</h2>${cronometro(e, op)}${RELATORIO().linhaDoExperimento(e, op)}</section>` });
   /** Só o relógio anda sozinho. O resto da tela espera um toque, para não atropelar quem está lendo. */
   const andar = () => { if (!document.hidden) for (const x of $$('[data-desde]')) x.textContent = relogio(Math.max(0, Date.now() - Number(x.dataset.desde))); };
   setInterval(andar, 1000);
   document.addEventListener('visibilitychange', () => { andar(); if (!document.hidden && app.tela === 'tempo' && !$('dialog.janela')) app.desenhar(); });
 
   /* ---------- Telas ---------- */
-  const ABAS = { dia: 'Dia', categorias: 'Categorias' };
+  const ABAS = { dia: 'Dia', semana: 'Semana', categorias: 'Categorias' };
   const abas = (aqui) => `<nav class="chips" aria-label="Tempo">${Object.entries(ABAS).map(([k, n]) => `<a href="#tempo/${k}" data-foco="aba:${k}"${k === aqui ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>`;
   const seta = (destino, rotulo, icone) => (destino ? `<a class="b-i" href="#tempo/${destino}" data-foco="${icone}" aria-label="${rotulo}">${ico(icone)}</a>` : `<span class="b-i" aria-hidden="true"></span>`);
-  const folhear = (titulo, antes, depois, nome) => `<div class="folhear">${seta(antes, `${nome} anterior`, 'voltar')}<h2>${titulo}</h2>${seta(depois, `Próximo ${nome.toLowerCase()}`, 'seguir')}</div>`;
+  const folhear = (titulo, antes, depois, nome) => `<div class="folhear">${seta(antes, `${nome} anterior`, 'voltar')}<h2>${titulo}</h2>${seta(depois, `Próximo ${nome.toLowerCase()}`.replace('Próximo semana', 'Próxima semana'), 'seguir')}</div>`;
 
   function linhaDoRegistro(e, r) {
     const c = P.categoria(e, r.cat); const i = P.intencao(e, r);
@@ -58,7 +59,13 @@
     const registros = lista.length ? `<section class="painel"><h2>Registros</h2><ul class="registros-t">${lista.map((r) => linhaDoRegistro(e, r)).join('')}</ul>${eHoje ? '' : `<div class="linha">${botao('Registrar algo que já fiz', 'tempo-depois', { modo: 'feito', dia }, { icone: 'mais' })}</div>`}</section>` : '';
     const nada = eHoje ? '' : `<section class="painel">${vazio('Nenhum registro neste dia', 'Tudo bem. Se lembrar de algo, dá para registrar agora.', botao('Registrar algo que já fiz', 'tempo-depois', { modo: 'feito', dia }, { icone: 'mais' }))}</section>`;
     return `${folhear(D.longa(dia).replace(/^./, (c) => c.toUpperCase()), `dia/${D.somar(dia, -1)}`, eHoje ? '' : `dia/${D.somar(dia, 1)}`, 'Dia')}
-      ${eHoje ? `<section class="painel" id="cronometro">${cronometro(e, op, { todas: true })}</section>` : ''}${lista.length ? registros : nada}`;
+      ${eHoje ? `<section class="painel" id="cronometro">${cronometro(e, op, { todas: true })}</section>` : ''}${lista.length ? `<div class="colunas"><div class="coluna">${RELATORIO().periodo(e, dia, dia, op)}</div><div class="coluna">${registros}</div></div>` : nada}`;
+  }
+  function telaSemana(e, op, param) {
+    const seg = D.valida(param) && param <= op.hoje ? D.segunda(param) : D.segunda(op.hoje); const fim = D.somar(seg, 6); const atual = seg === D.segunda(op.hoje);
+    const corpo = P.noPeriodo(e, seg, fim, op.instante).length ? RELATORIO().semana(e, seg, op)
+      : `<section class="painel">${vazio(atual ? 'A semana ainda está em branco' : 'Nenhum registro nesta semana', atual ? 'Um play já basta para começar a ver o desenho dela.' : 'Sem registros, não há o que contar, e nada a compensar.', atual ? elo('Dar o primeiro play', 'tempo/dia', { icone: 'play', classe: 'forte' }) : '')}</section>`;
+    return `${folhear(`${D.curta(seg)} a ${D.curta(fim)}`, `semana/${D.somar(seg, -7)}`, atual ? '' : `semana/${D.somar(seg, 7)}`, 'Semana')}${corpo}`;
   }
   function telaCategorias(e) {
     const linha = (c) => `<li><button type="button" ${acao('tempo-categoria', { id: c.id })}><i class="ponto" data-cor="${c.cor}"></i><span><b>${esc(c.nome)}</b><small>${P.INTENCOES[c.intencao]}</small></span>${ico('editar')}<span class="so-leitor">Editar</span></button></li>`;
@@ -70,7 +77,7 @@
     titulo: 'Tempo', menu: { nome: 'Tempo', icone: 'tempo', ordem: 32 },
     desenhar(e, op, [aba = 'dia', param]) {
       const qual = ABAS[aba] ? aba : 'dia';
-      return `<div class="titulo"><h1 tabindex="-1">Pra onde foi meu tempo?</h1></div>${abas(qual)}${{ dia: telaDia, categorias: telaCategorias }[qual](e, op, param)}`;
+      return `<div class="titulo"><h1 tabindex="-1">Pra onde foi meu tempo?</h1></div>${abas(qual)}${{ dia: telaDia, semana: telaSemana, categorias: telaCategorias }[qual](e, op, param)}`;
     }
   });
 
