@@ -1,0 +1,32 @@
+# Publica o app no GitHub Pages. Só roda depois de ligar Settings > Pages > Source: GitHub Actions.
+name: Página
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pagina
+jobs:
+  publicar:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.repository.has_pages }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm test
+      - run: mkdir -p site && cp -r index.html sw.js manifest.json css js fontes icones site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: pagina
+        uses: actions/deploy-pages@v4
