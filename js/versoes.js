@@ -29,6 +29,14 @@ globalThis.M27_VERSOES = [
     "d": "furei, estou sem tempo, perdi a motivação, meta atrasada e quero desistir. Regras fixas, sem inteligência artificial."
    },
    {
+    "t": "Revisões:",
+    "d": "a da semana em três passos e a do mês por área, com histórico."
+   },
+   {
+    "t": "Parede de conquistas",
+    "d": "com marcos automáticos e os seus, e uma carta para dezembro de 2027."
+   },
+   {
     "t": "Instala no celular e funciona sem internet.",
     "d": "Tema escuro, claro ou o do sistema."
    }

@@ -195,6 +195,19 @@ details summary { display: flex; align-items: center; min-height: 44px; color: v
 .respostas-lista { display: grid; gap: 8px; } .respostas-lista :is(a, button) { min-height: 60px; background: var(--superficie); font-weight: 600; font-size: 1.05rem; } .respostas-lista [aria-pressed="true"] { border-color: var(--elo); }
 #plano, form#revisao[data-tipo="mes"] { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
 
+/* ---------- Revisões ---------- */
+.links { display: grid; gap: 6px; } .fatos { display: grid; gap: 6px; } .fatos li { display: flex; gap: 8px; } .fatos .i { color: var(--elo); margin-top: .1em; }
+.furos { display: grid; gap: 12px; } .furos li { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); align-items: center; } .furos small { display: block; }
+.focos { display: flex; flex-wrap: wrap; gap: 8px; } .focos legend { float: left; width: 100%; } .focos .selo { width: 28px; height: 28px; border-radius: 9px; font-size: .8rem; }
+.area-mes h2 { display: flex; align-items: center; gap: 10px; }
+
+/* ---------- Conquistas e carta ---------- */
+.carta-porta > p { display: flex; align-items: center; gap: 12px; } .carta-porta > p > .i { font-size: 1.4rem; color: var(--elo); } .carta-porta small { display: block; } .carta-porta .b { justify-self: start; }
+.parede { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.parede li { position: relative; display: grid; gap: 6px; align-content: start; padding: 16px 14px; border-radius: 18px; background: var(--superficie); border-bottom: 4px solid var(--cor); } .parede h2 { font-size: 1.08rem; } .parede p { color: var(--suave); line-height: 1.35; } .parede .b-i { position: absolute; top: 6px; right: 6px; }
+.quadros { display: flex; gap: 12px; align-items: end; } .quadros i { width: 54px; height: 66px; border: 2px dashed var(--linha-forte); border-radius: 12px; } .quadros i:nth-child(2) { height: 84px; border-color: var(--roxo); }
+.papel { padding: 20px 18px; border-radius: 18px; background: var(--superficie); font-size: 1.1rem; line-height: 1.7; min-height: 50dvh; }
+
 /* ---------- Telas maiores ---------- */
 @media (min-width: 700px) {
   .ano { justify-content: flex-start; text-align: left; } .janela { margin: auto; border-radius: 24px; } .painel { padding: 22px; } .faixa:not(.recuperar) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; } .faixa > p { flex: 1 1 260px; }
