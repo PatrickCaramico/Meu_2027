@@ -44,6 +44,9 @@ export function viverNaPagina() {
   Object.assign(R.abrir(e, 'semana', '2027-02-22'), { avancei: 'Terminei a primeira metade do curso.', foco: 'Dormir mais cedo.', feitaEm: '2027-02-28' });
   const mes = R.abrir(e, 'mes', '2027-02'); mes.feitaEm = '2027-03-01'; mes.areas.corpo = { nota: 4, texto: 'Voltei depois da semana parada.' }; mes.areas.dinheiro = { nota: 3, texto: '' };
   e.carta = { texto: 'Oi. Se você está lendo isto em dezembro, chegamos.\n\nEspero que a reserva exista e que o curso tenha acabado. Mais do que isso, espero que você tenha voltado todas as vezes em que parou.', em: '2027-01-06' };
+  const Q = M27.prioridades;
+  for (const [nome, lugar, data, meta] of [['Marcar o check-up', 'fazer', '2027-03-11', treino.id], ['Renovar o documento', 'agendar', '2027-03-12'], ['Assistir à aula 9', 'agendar', '2027-03-20', curso.id], ['Organizar as fotos da viagem', 'agendar'], ['Responder a pesquisa do condomínio', 'encurtar', '2027-03-11'], ['Comparar mais modelos de cadeira', 'soltar'], ['Ideia: jantar com os amigos', '']]) Q.criar(e, { nome, lugar, data, meta }, '2027-03-08');
+  Q.fechar(e, Q.criar(e, { nome: 'Pagar a conta de luz', lugar: 'fazer' }, '2027-03-08').id, 'feita', '2027-03-09');
   // Dez dias de registros de tempo, com um experimento combinado na semana de 1 de março.
   const P = M27.tempo; const agora = Date.now();
   for (let k = 0; k < 10; k++) {

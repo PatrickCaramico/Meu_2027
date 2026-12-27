@@ -224,6 +224,12 @@ details summary { display: flex; align-items: center; min-height: 44px; color: v
 .grade.larga { grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); } .janela footer { flex-wrap: wrap; }
 .cores span::before { content: ""; width: 14px; height: 14px; margin-right: 8px; border-radius: 5px; background: var(--cor); border: 1px solid var(--superficie); }
 
+/* ---------- Prioridades ---------- */
+#anotar, .prios { display: grid; grid-template-columns: minmax(0, 1fr); } #anotar { gap: 8px; } .anotar { display: flex; gap: 8px; } .anotar input { flex: 1; min-width: 0; min-height: 48px; padding: 9px 12px; border: 1px solid var(--linha-forte); border-radius: 11px; background: var(--fundo); } .anotar .b { flex: none; }
+.matriz { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); } .quadrante { border-top: 4px solid var(--linha-forte); } .quadrante[data-lugar="fazer"] { border-color: var(--ciano); } .quadrante[data-lugar="agendar"] { border-color: var(--roxo); }
+.prio { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 4px 0; border-top: 1px solid var(--linha); } .prio:first-child { border-top: 0; } .prio .b-i { margin-left: -9px; } .prio-nome { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 4px 0; border: 0; background: none; text-align: left; } .prio-nome b { font-weight: 600; } .prio-nome small { display: block; } .prio-nome:hover b { text-decoration: underline; }
+.triar { flex-basis: 100%; padding: 0 0 10px; } .ver { flex: none !important; color: var(--elo); font-weight: 600; } details[open] > summary { margin-bottom: 8px; }
+
 /* ---------- Conquistas e carta ---------- */
 .carta-porta > p { display: flex; align-items: center; gap: 12px; } .carta-porta > p > .i { font-size: 1.4rem; color: var(--elo); } .carta-porta small { display: block; } .carta-porta .b { justify-self: start; }
 .parede { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
@@ -242,6 +248,7 @@ details summary { display: flex; align-items: center; min-height: 44px; color: v
   #menu > * { flex: none; flex-direction: row; gap: 12px; padding: 11px 14px; font-size: 1rem; } #menu > *:hover { background: var(--superficie); } #menu [aria-current] { background: var(--superficie-2); }
   #menu .so-largo { display: flex; } #menu .so-estreito { display: none; }
   .colunas { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .colunas:has(> .coluna:empty) { grid-template-columns: minmax(0, 1fr); } #aviso { bottom: 24px; }
+  .matriz { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .chegando #tela { grid-column: 1 / -1; margin: auto; }
 }
 @media (prefers-reduced-motion: no-preference) {
