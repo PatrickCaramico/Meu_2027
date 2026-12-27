@@ -1,0 +1,468 @@
+{
+ "app": "meu-2027",
+ "tipo": "backup",
+ "formato": 1,
+ "versao": "1.0.0",
+ "exportadoEm": "2027-03-10T22:10:00.000Z",
+ "estado": {
+  "formato": 1,
+  "criadoEm": "2027-01-04",
+  "alteradoEm": "2027-03-10T22:10:00.000Z",
+  "config": {
+   "tema": "escuro",
+   "backupEm": ""
+  },
+  "metas": [
+   {
+    "id": "cfd44ac3f666",
+    "tipo": "habito",
+    "area": "corpo",
+    "nome": "Fazer exercício",
+    "porque": "Ter mais disposição no dia a dia.",
+    "passo": "Separar a roupa na noite anterior.",
+    "prazo": "2027-12-31",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "vezes": 3,
+    "minimo": "Exercício de 20 minutos",
+    "dispensada": "",
+    "marcas": {
+     "2027-01-04": "feito",
+     "2027-01-06": "feito",
+     "2027-01-08": "feito",
+     "2027-01-11": "feito",
+     "2027-01-13": "feito",
+     "2027-01-15": "feito",
+     "2027-01-18": "feito",
+     "2027-01-20": "feito",
+     "2027-01-22": "minimo",
+     "2027-01-25": "feito",
+     "2027-01-27": "feito",
+     "2027-01-29": "feito",
+     "2027-02-01": "feito",
+     "2027-02-03": "feito",
+     "2027-02-05": "feito",
+     "2027-02-15": "feito",
+     "2027-02-17": "feito",
+     "2027-02-19": "feito",
+     "2027-02-22": "feito",
+     "2027-02-24": "feito",
+     "2027-02-26": "feito",
+     "2027-03-01": "feito",
+     "2027-03-03": "feito",
+     "2027-03-05": "minimo",
+     "2027-03-08": "feito"
+    },
+    "ajustes": {}
+   },
+   {
+    "id": "dfb97ea91c4a",
+    "tipo": "habito",
+    "area": "mente",
+    "nome": "Ler antes de dormir",
+    "porque": "Desligar a cabeça.",
+    "passo": "",
+    "prazo": "2027-12-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "vezes": 5,
+    "minimo": "",
+    "dispensada": "",
+    "marcas": {
+     "2027-01-04": "feito",
+     "2027-01-05": "feito",
+     "2027-01-06": "feito",
+     "2027-01-07": "feito",
+     "2027-01-08": "feito",
+     "2027-01-11": "feito",
+     "2027-01-12": "feito",
+     "2027-01-13": "feito",
+     "2027-01-14": "feito",
+     "2027-01-15": "feito",
+     "2027-01-18": "feito",
+     "2027-01-19": "feito",
+     "2027-01-20": "feito",
+     "2027-01-21": "feito",
+     "2027-01-22": "feito",
+     "2027-01-25": "feito",
+     "2027-01-26": "feito",
+     "2027-01-27": "feito",
+     "2027-01-28": "feito",
+     "2027-01-29": "feito",
+     "2027-02-01": "feito",
+     "2027-02-02": "feito",
+     "2027-02-03": "feito",
+     "2027-02-04": "feito",
+     "2027-02-05": "feito",
+     "2027-02-08": "feito",
+     "2027-02-09": "feito",
+     "2027-02-10": "feito",
+     "2027-02-11": "feito",
+     "2027-02-12": "feito",
+     "2027-02-15": "feito",
+     "2027-02-16": "feito",
+     "2027-02-17": "feito",
+     "2027-02-18": "feito",
+     "2027-02-19": "feito",
+     "2027-02-22": "feito",
+     "2027-02-23": "feito",
+     "2027-02-24": "feito",
+     "2027-02-25": "feito",
+     "2027-02-26": "feito",
+     "2027-03-01": "feito",
+     "2027-03-02": "feito",
+     "2027-03-03": "feito",
+     "2027-03-04": "feito",
+     "2027-03-05": "feito"
+    },
+    "ajustes": {
+     "2027-03-08": 4
+    }
+   },
+   {
+    "id": "1c3b5de93684",
+    "tipo": "resultado",
+    "area": "dinheiro",
+    "nome": "Montar uma reserva",
+    "porque": "Dormir tranquilo quando aparecer um imprevisto.",
+    "passo": "Agendar a transferência do dia 5.",
+    "prazo": "2027-12-31",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "alvo": 6000,
+    "inicial": 0,
+    "unidade": "R$",
+    "historico": [
+     {
+      "data": "2027-01-04",
+      "valor": 0
+     },
+     {
+      "data": "2027-01-05",
+      "valor": 230
+     },
+     {
+      "data": "2027-01-19",
+      "valor": 460
+     },
+     {
+      "data": "2027-02-02",
+      "valor": 690
+     },
+     {
+      "data": "2027-02-16",
+      "valor": 920
+     },
+     {
+      "data": "2027-03-02",
+      "valor": 1150
+     }
+    ],
+    "atual": 1150
+   },
+   {
+    "id": "4e0e54c049c8",
+    "tipo": "projeto",
+    "area": "carreira",
+    "nome": "Terminar um curso",
+    "porque": "Abrir uma porta nova.",
+    "passo": "Assistir à aula 9.",
+    "prazo": "2027-06-30",
+    "foco": true,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "etapas": [
+     {
+      "id": "9ff87628b1a9",
+      "nome": "Escolher o curso",
+      "feitaEm": "2027-01-14"
+     },
+     {
+      "id": "d9a989fed102",
+      "nome": "Primeira metade das aulas",
+      "feitaEm": "2027-02-14"
+     },
+     {
+      "id": "750e555ee781",
+      "nome": "Segunda metade das aulas",
+      "feitaEm": ""
+     },
+     {
+      "id": "e23a1d333219",
+      "nome": "Projeto final",
+      "feitaEm": ""
+     }
+    ]
+   },
+   {
+    "id": "78448d78bf78",
+    "tipo": "projeto",
+    "area": "canal",
+    "nome": "Publicar oito vídeos",
+    "porque": "",
+    "passo": "",
+    "prazo": "2027-08-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "etapas": [
+     {
+      "id": "e7f0894a5d28",
+      "nome": "Vídeo 1",
+      "feitaEm": ""
+     },
+     {
+      "id": "d270c659e884",
+      "nome": "Vídeo 2",
+      "feitaEm": ""
+     },
+     {
+      "id": "21a889e394e4",
+      "nome": "Vídeo 3",
+      "feitaEm": ""
+     },
+     {
+      "id": "e971a9fba06f",
+      "nome": "Vídeo 4",
+      "feitaEm": ""
+     },
+     {
+      "id": "b9999947a8fe",
+      "nome": "Vídeo 5",
+      "feitaEm": ""
+     },
+     {
+      "id": "d25a830c4a13",
+      "nome": "Vídeo 6",
+      "feitaEm": ""
+     },
+     {
+      "id": "5793408780d9",
+      "nome": "Vídeo 7",
+      "feitaEm": ""
+     },
+     {
+      "id": "d38c9e251f44",
+      "nome": "Vídeo 8",
+      "feitaEm": ""
+     }
+    ]
+   },
+   {
+    "id": "6eba3507f136",
+    "tipo": "resultado",
+    "area": "casa",
+    "nome": "Almoços em família",
+    "porque": "",
+    "passo": "",
+    "prazo": "2027-12-31",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "alvo": 24,
+    "inicial": 0,
+    "unidade": "almoços",
+    "historico": [
+     {
+      "data": "2027-01-04",
+      "valor": 0
+     }
+    ],
+    "atual": 0
+   },
+   {
+    "id": "4636923a6991",
+    "tipo": "limite",
+    "area": "lazer",
+    "nome": "Menos tela à noite",
+    "porque": "",
+    "passo": "",
+    "prazo": "",
+    "foco": false,
+    "arquivadaEm": "",
+    "criadaEm": "2027-01-04",
+    "exemplo": false,
+    "pausas": [],
+    "maximo": 5,
+    "periodo": "semana",
+    "unidade": "horas",
+    "usos": [
+     {
+      "id": "92db5cf4c37a",
+      "data": "2027-03-09",
+      "valor": 2
+     }
+    ]
+   }
+  ],
+  "rotas": [
+   {
+    "id": "984f6c787d0d",
+    "meta": "dfb97ea91c4a",
+    "origem": "furei",
+    "criadaEm": "2027-03-10",
+    "data": "2027-03-11",
+    "hora": 1170,
+    "fazer": "Ler 2 páginas",
+    "passos": [
+     "Imprevisto acontece. O horário novo já desvia dele.",
+     "Faça a parte pequena: Ler 2 páginas.",
+     "O que ficou para trás não se soma ao próximo dia."
+    ],
+    "motivo": "imprevisto",
+    "remarcada": 0,
+    "situacao": "aberta",
+    "fechadaEm": ""
+   }
+  ],
+  "abertura": {
+   "feita": true,
+   "passo": 3,
+   "conquistar": "Uma reserva que me deixe tranquilo e um curso terminado.",
+   "reduzir": "Tela até tarde.",
+   "ser": "Alguém com mais energia e menos pressa."
+  },
+  "revisoes": [
+   {
+    "id": "semana:2027-02-22",
+    "tipo": "semana",
+    "chave": "2027-02-22",
+    "feitaEm": "2027-02-28",
+    "passo": 0,
+    "avancei": "Terminei a primeira metade do curso.",
+    "furou": "",
+    "foco": "Dormir mais cedo.",
+    "motivos": {}
+   },
+   {
+    "id": "mes:2027-02",
+    "tipo": "mes",
+    "chave": "2027-02",
+    "feitaEm": "2027-03-01",
+    "areas": {
+     "dinheiro": {
+      "nota": 3,
+      "texto": ""
+     },
+     "corpo": {
+      "nota": 4,
+      "texto": "Voltei depois da semana parada."
+     },
+     "carreira": {
+      "nota": 0,
+      "texto": ""
+     },
+     "canal": {
+      "nota": 0,
+      "texto": ""
+     },
+     "casa": {
+      "nota": 0,
+      "texto": ""
+     },
+     "mente": {
+      "nota": 0,
+      "texto": ""
+     },
+     "lazer": {
+      "nota": 0,
+      "texto": ""
+     }
+    }
+   }
+  ],
+  "conquistas": [
+   {
+    "id": "cfd44ac3f666:primeira",
+    "titulo": "Primeira vez",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-04",
+    "oculta": false
+   },
+   {
+    "id": "dfb97ea91c4a:primeira",
+    "titulo": "Primeira vez",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-04",
+    "oculta": false
+   },
+   {
+    "id": "4e0e54c049c8:parte-25",
+    "titulo": "25% do caminho",
+    "detalhe": "Terminar um curso",
+    "area": "carreira",
+    "data": "2027-01-14",
+    "oculta": false
+   },
+   {
+    "id": "dfb97ea91c4a:vezes-10",
+    "titulo": "10 vezes",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-15",
+    "oculta": false
+   },
+   {
+    "id": "cfd44ac3f666:vezes-10",
+    "titulo": "10 vezes",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-25",
+    "oculta": false
+   },
+   {
+    "id": "cfd44ac3f666:semanas-4",
+    "titulo": "4 semanas de sequência",
+    "detalhe": "Fazer exercício",
+    "area": "corpo",
+    "data": "2027-01-29",
+    "oculta": false
+   },
+   {
+    "id": "dfb97ea91c4a:semanas-4",
+    "titulo": "4 semanas de sequência",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-01-29",
+    "oculta": false
+   },
+   {
+    "id": "dfb97ea91c4a:vezes-25",
+    "titulo": "25 vezes",
+    "detalhe": "Ler antes de dormir",
+    "area": "mente",
+    "data": "2027-02-05",
+    "oculta": false
+   },
+   {
+    "id": "4e0e54c049c8:parte-50",
+    "titulo": "50% do caminho",
+    "detalhe": "Terminar um curso",
+    "area": "carreira",
+    "data": "2027-02-14",
+    "oculta": false
+   }
+  ],
+  "carta": {
+   "texto": "Oi. Se você está lendo isto em dezembro, chegamos.\n\nEspero que a reserva exista e que o curso tenha acabado. Mais do que isso, espero que você tenha voltado todas as vezes em que parou.",
+   "em": "2027-01-06"
+  }
+ }
+}
