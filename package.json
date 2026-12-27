@@ -1,0 +1,20 @@
+{
+  "name": "meu-2027",
+  "version": "1.0.0",
+  "description": "Meu 2027: painel pessoal de objetivos e sonhos, com rota de volta para quando algo fura, em HTML, CSS e JavaScript puro",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:PatrickCaramico/Meu_2027",
+  "scripts": {
+    "test": "node --test testes/*.test.mjs",
+    "servir": "node ferramentas/servir.mjs",
+    "marca": "node ferramentas/marca.mjs",
+    "icones": "node ferramentas/icones.mjs",
+    "navegador": "playwright test",
+    "capturas": "node ferramentas/capturas.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "axe-core": "4.14.1"
+  }
+}
